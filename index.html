@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AIT BENNACER Studio — Mobile Apps & Digital Experiences</title>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#050811;--card:#0e1525;--line:#ffffff17;--g:#10b981;--b:#3b82f6;--text:#f8fafc;--muted:#9aa8bd}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Sora,system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;overflow-x:hidden}
+canvas{position:fixed;inset:0;width:100%;height:100%;z-index:-1}
+.wrap{max-width:1040px;margin:auto;padding:0 20px}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible{outline:2px solid #34d399;outline-offset:3px}
+nav{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;padding:22px 0;font-size:14px}
+nav b{font-size:17px}
+nav div{display:flex;gap:20px;color:var(--muted)}
+.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center;padding:50px 0 80px}
+h1{font-size:clamp(34px,5.4vw,58px);line-height:1.12;font-weight:800;background:linear-gradient(100deg,#fff 30%,#34d399,#60a5fa,#fff 80%);background-size:250%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 8s linear infinite}
+@keyframes shine{to{background-position:-250%}}
+.hero p{color:var(--muted);margin:20px 0 28px;max-width:520px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{padding:13px 24px;border-radius:99px;border:1px solid var(--line);font-weight:600;font-size:14px;transition:transform .2s,box-shadow .2s}
+.btn.main{background:var(--g);color:var(--bg);border-color:var(--g)}
+.btn:hover{box-shadow:0 8px 28px #10b98150}
+.demo{text-align:center;perspective:900px}
+.phone{width:250px;height:470px;margin:auto;border:8px solid #1c2740;border-radius:40px;background:var(--card);padding:28px 16px;text-align:left;box-shadow:0 30px 80px #3b82f640;transition:transform .15s}
+.screen{display:none;animation:in .4s}
+.screen.on{display:block}
+@keyframes in{from{opacity:0;transform:translateX(20px)}}
+.screen h4{margin-bottom:16px}
+.row{height:54px;border-radius:14px;margin-bottom:12px;background:#ffffff0d;display:flex;align-items:center;gap:10px;padding:0 12px;font-size:12px;cursor:pointer;border:0;width:100%;color:inherit;font-family:inherit}
+.row i{width:22px;height:22px;border-radius:7px;border:2px solid var(--g)}
+.row.done i{background:var(--g)}
+.row.done{opacity:.55;text-decoration:line-through}
+.banner{height:150px;border-radius:18px;background:linear-gradient(135deg,var(--g),var(--b));margin-bottom:14px}
+.screen input{width:100%;accent-color:var(--g)}
+.big{font-size:54px;font-weight:800;color:#34d399;text-align:center;margin:40px 0}
+.tabs{display:flex;justify-content:center;gap:6px;margin-top:18px}
+.tabs button{background:none;border:1px solid var(--line);color:var(--muted);border-radius:99px;padding:7px 14px;font:600 12px Sora,sans-serif;cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--text);color:var(--bg)}
+h2{font-size:28px;margin:30px 0 22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.card{border:1px solid var(--line);border-radius:22px;padding:28px;background:radial-gradient(280px at var(--x,-300px) var(--y,-300px),#10b98133,transparent),var(--card)}
+.card span{font-size:30px}
+.card h3{margin:12px 0 8px;font-size:18px}
+.card p{color:var(--muted);font-size:14px}
+footer{margin-top:80px;padding:30px 0;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;color:var(--muted);font-size:13px}
+footer a{color:#34d399}
+@media(max-width:760px){.hero{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<canvas id="sky" aria-hidden="true"></canvas>
+<div class="wrap">
+<nav>
+  <b>◆ AIT BENNACER</b>
+  <div><a href="#services">Services</a><a href="#apps">Apps</a><a href="https://github.io">Privacy</a></div>
+</nav>
+
+<header class="hero">
+  <div>
+    <h1>Crafting High-Converting Landing Pages &amp; Smart Mobile Apps</h1>
+    <p>We design and build sleek, privacy-first Android applications, interactive web tools, and conversion-focused landing pages tailored for modern users.</p>
+    <div class="btns">
+      <a class="btn main" href="#apps">Explore Our Apps</a>
+      <a class="btn" href="mailto:support@aitbennacer.app">Contact Studio</a>
+    </div>
+  </div>
+  <div class="demo">
+    <div class="phone" id="phone">
+      <div class="screen on">
+        <h4>Android app. Tap a task</h4>
+        <button class="row"><i></i>Sketch the idea</button>
+        <button class="row"><i></i>Design the screens</button>
+        <button class="row"><i></i>Ship to users</button>
+      </div>
+      <div class="screen">
+        <h4>Landing page</h4>
+        <div class="banner"></div>
+        <div class="row">Fast loading</div>
+        <div class="row">Clear call to action</div>
+      </div>
+      <div class="screen">
+        <h4>Web tool: tip calculator</h4>
+        <label for="bill">Bill amount</label>
+        <input id="bill" type="range" min="0" max="500" value="120">
+        <div class="big" id="tip">12.0</div>
+        <p style="text-align:center">10% tip</p>
+      </div>
+    </div>
+    <div class="tabs">
+      <button aria-pressed="true">App</button>
+      <button aria-pressed="false">Landing</button>
+      <button aria-pressed="false">Web tool</button>
+    </div>
+  </div>
+</header>
+
+<section id="services">
+  <h2>What We Build</h2>
+  <div class="grid">
+    <div class="card"><span>📱</span><h3>Android Applications</h3><p>Fast, offline-capable mobile apps with intuitive UI/UX, smart utility tools, and zero unnecessary data tracking.</p></div>
+    <div class="card"><span>🚀</span><h3>High-Converting Landing Pages</h3><p>Modern, responsive product pages and e-commerce storefronts engineered for speed, trust, and maximum conversions.</p></div>
+    <div class="card"><span>⚡</span><h3>Interactive Web Tools</h3><p>Lightweight tools that run in the browser and solve one problem well.</p></div>
+  </div>
+</section>
+
+<section id="apps">
+  <h2>Our Apps</h2>
+  <!-- Replace these two cards with your real apps -->
+  <div class="grid">
+    <div class="card"><h3>Your first app</h3><p>Add a short description and its Google Play link here.</p></div>
+    <div class="card"><h3>Your second app</h3><p>Add a short description and its Google Play link here.</p></div>
+  </div>
+</section>
+
+<footer>
+  <span>© <span id="year">2026</span> AIT BENNACER Studio</span>
+  <a href="mailto:support@aitbennacer.app">support@aitbennacer.app</a>
+</footer>
+</div>
+
+<script>
+const $ = s => document.querySelectorAll(s);
+const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+document.getElementById('year').textContent = new Date().getFullYear();
+
+const tabs = $('.tabs button'), screens = $('.screen');
+tabs.forEach((t, i) => t.onclick = () => {
+  tabs.forEach((x, j) => x.setAttribute('aria-pressed', i === j));
+  screens.forEach((s, j) => s.classList.toggle('on', i === j));
+});
+$('button.row').forEach(r => r.onclick = () => r.classList.toggle('done'));
+document.getElementById('bill').oninput = e =>
+  document.getElementById('tip').textContent = (e.target.value * 0.1).toFixed(1);
+
+$('.card').forEach(c => c.onpointermove = e => {
+  const r = c.getBoundingClientRect();
+  c.style.setProperty('--x', e.clientX - r.left + 'px');
+  c.style.setProperty('--y', e.clientY - r.top + 'px');
+});
+
+const phone = document.getElementById('phone');
+const cv = document.getElementById('sky'), ctx = cv.getContext('2d');
+let mouse = {x: -999, y: -999}, dots = [];
+function size() {
+  cv.width = innerWidth; cv.height = innerHeight;
+  dots = Array.from({length: Math.min(90, innerWidth / 14)}, () => ({
+    x: Math.random() * cv.width, y: Math.random() * cv.height,
+    vx: Math.random() * .4 - .2, vy: Math.random() * .4 - .2
+  }));
+  if (still) draw();
+}
+function line(a, b, max) {
+  const d = Math.hypot(a.x - b.x, a.y - b.y);
+  if (d > max) return;
+  ctx.strokeStyle = `rgba(52,211,153,${(1 - d / max) * .35})`;
+  ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
+}
+function draw() {
+  ctx.clearRect(0, 0, cv.width, cv.height);
+  ctx.fillStyle = '#60a5fa88';
+  dots.forEach((d, i) => {
+    if (!still) { d.x = (d.x + d.vx + cv.width) % cv.width; d.y = (d.y + d.vy + cv.height) % cv.height; }
+    ctx.fillRect(d.x, d.y, 2, 2);
+    dots.slice(i + 1).forEach(o => line(d, o, 110));
+    line(d, mouse, 170);
+  });
+  if (!still) requestAnimationFrame(draw);
+}
+addEventListener('resize', size);
+addEventListener('pointermove', e => {
+  mouse = {x: e.clientX, y: e.clientY};
+  if (still) return;
+  const x = e.clientX / innerWidth - .5, y = e.clientY / innerHeight - .5;
+  phone.style.transform = `rotateY(${x * 18}deg) rotateX(${-y * 12}deg)`;
+});
+size();
+if (!still) draw();
+</script>
+</body>
+</html>
