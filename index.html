@@ -1,186 +1,132 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AIT BENNACER Studio — Mobile Apps & Digital Experiences</title>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&display=swap" rel="stylesheet">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AIT BENNACER Studio — Apps & Web Experiences</title>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;900&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#050811;--card:#0e1525;--line:#ffffff17;--g:#10b981;--b:#3b82f6;--text:#f8fafc;--muted:#9aa8bd}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:Sora,system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;overflow-x:hidden}
-canvas{position:fixed;inset:0;width:100%;height:100%;z-index:-1}
-.wrap{max-width:1040px;margin:auto;padding:0 20px}
-a{color:inherit;text-decoration:none}
-a:focus-visible,button:focus-visible{outline:2px solid #34d399;outline-offset:3px}
-nav{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;padding:22px 0;font-size:14px}
-nav b{font-size:17px}
-nav div{display:flex;gap:20px;color:var(--muted)}
-.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center;padding:50px 0 80px}
-h1{font-size:clamp(34px,5.4vw,58px);line-height:1.12;font-weight:800;background:linear-gradient(100deg,#fff 30%,#34d399,#60a5fa,#fff 80%);background-size:250%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 8s linear infinite}
-@keyframes shine{to{background-position:-250%}}
-.hero p{color:var(--muted);margin:20px 0 28px;max-width:520px}
-.btns{display:flex;gap:12px;flex-wrap:wrap}
-.btn{padding:13px 24px;border-radius:99px;border:1px solid var(--line);font-weight:600;font-size:14px;transition:transform .2s,box-shadow .2s}
-.btn.main{background:var(--g);color:var(--bg);border-color:var(--g)}
-.btn:hover{box-shadow:0 8px 28px #10b98150}
-.demo{text-align:center;perspective:900px}
-.phone{width:250px;height:470px;margin:auto;border:8px solid #1c2740;border-radius:40px;background:var(--card);padding:28px 16px;text-align:left;box-shadow:0 30px 80px #3b82f640;transition:transform .15s}
-.screen{display:none;animation:in .4s}
-.screen.on{display:block}
-@keyframes in{from{opacity:0;transform:translateX(20px)}}
-.screen h4{margin-bottom:16px}
-.row{height:54px;border-radius:14px;margin-bottom:12px;background:#ffffff0d;display:flex;align-items:center;gap:10px;padding:0 12px;font-size:12px;cursor:pointer;border:0;width:100%;color:inherit;font-family:inherit}
-.row i{width:22px;height:22px;border-radius:7px;border:2px solid var(--g)}
-.row.done i{background:var(--g)}
-.row.done{opacity:.55;text-decoration:line-through}
-.banner{height:150px;border-radius:18px;background:linear-gradient(135deg,var(--g),var(--b));margin-bottom:14px}
-.screen input{width:100%;accent-color:var(--g)}
-.big{font-size:54px;font-weight:800;color:#34d399;text-align:center;margin:40px 0}
-.tabs{display:flex;justify-content:center;gap:6px;margin-top:18px}
-.tabs button{background:none;border:1px solid var(--line);color:var(--muted);border-radius:99px;padding:7px 14px;font:600 12px Sora,sans-serif;cursor:pointer}
-.tabs button[aria-pressed=true]{background:var(--text);color:var(--bg)}
-h2{font-size:28px;margin:30px 0 22px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
-.card{border:1px solid var(--line);border-radius:22px;padding:28px;background:radial-gradient(280px at var(--x,-300px) var(--y,-300px),#10b98133,transparent),var(--card)}
-.card span{font-size:30px}
-.card h3{margin:12px 0 8px;font-size:18px}
-.card p{color:var(--muted);font-size:14px}
-footer{margin-top:80px;padding:30px 0;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;color:var(--muted);font-size:13px}
-footer a{color:#34d399}
-@media(max-width:760px){.hero{grid-template-columns:1fr}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto}}
+:root{--m:#2dd4bf;--v:#a78bfa;--p:#fb7185;--line:#ffffff1c;--mut:#b6b3d1}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:Outfit,system-ui,sans-serif;background:#0c0a1d;color:#fff;line-height:1.55;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:-30%;z-index:-1;background:radial-gradient(circle at 25% 25%,#6d28d977,transparent 30%),radial-gradient(circle at 75% 35%,#0d948866,transparent 30%),radial-gradient(circle at 50% 80%,#be185d55,transparent 30%);animation:aur 14s ease-in-out infinite alternate}
+@keyframes aur{to{transform:translate(8%,-6%) rotate(12deg)}}
+a{color:inherit;text-decoration:none}button,input{font:inherit;color:inherit}button{cursor:pointer}
+.w{max-width:1080px;margin:auto;padding:0 18px}
+nav{position:sticky;top:10px;z-index:9;display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:10px;padding:12px 18px;border:1px solid var(--line);border-radius:99px;background:#14112bcc;backdrop-filter:blur(14px);font-size:14px}
+nav div{display:flex;gap:14px}
+header{text-align:center;padding:70px 0 40px}
+h1{font-size:clamp(40px,9vw,92px);line-height:1;font-weight:900;letter-spacing:-2px}
+.g{background:linear-gradient(90deg,var(--m),var(--v),var(--p),var(--m));background-size:300%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sh 6s linear infinite}
+@keyframes sh{to{background-position:300%}}
+header p{color:var(--mut);max-width:540px;margin:20px auto 28px}
+.btn{display:inline-block;background:linear-gradient(90deg,var(--m),var(--v));color:#0c0a1d;font-weight:600;border:0;border-radius:99px;padding:13px 28px}
+h2{font-size:clamp(28px,5vw,44px);text-align:center;margin:90px 0 30px;scroll-margin-top:90px}
+.phone{width:300px;height:600px;margin:auto;padding:11px;border-radius:52px;background:linear-gradient(145deg,#6b6a7a,#16151f 30%,#3a3947);box-shadow:0 40px 90px #000a}
+.scr{height:100%;border-radius:42px;background:linear-gradient(170deg,#1d1a3d,#0b0a17);display:flex;flex-direction:column;overflow:hidden;position:relative;text-align:left}
+.bar{display:flex;justify-content:space-between;padding:12px 22px;font-size:12px}
+.bar:after{content:"▂▄▆ ▮"}
+.cam{position:absolute;top:12px;left:50%;width:14px;height:14px;margin-left:-7px;border-radius:9px;background:#000}
+.tool{flex:1;padding:14px 16px;overflow:auto}.tool[hidden]{display:none}
+.out{font-size:38px;font-weight:600;text-align:right;margin:8px 0 14px;overflow-wrap:anywhere}
+.keys{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.keys button,.tool .k{border:0;border-radius:16px;background:#ffffff14;padding:13px 0;font-size:18px}
+.tool input{width:100%;background:#ffffff12;border:1px solid var(--line);border-radius:12px;padding:10px;margin:6px 0}
+.tool .k{width:100%;font-size:15px;background:#0f766e;margin-top:6px}
+.tool li{display:flex;justify-content:space-between;list-style:none;border-bottom:1px solid var(--line);padding:7px 0;font-size:14px}
+.dock{display:grid;grid-template-columns:repeat(3,1fr);padding:10px 10px 20px;background:#ffffff0d}
+.dock button{background:none;border:0;font-size:11px;opacity:.5}.dock button[aria-pressed=true]{opacity:1}.dock i{display:block;font-size:24px;font-style:normal}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.card{position:relative;border:1px solid var(--line);border-radius:28px;padding:26px;background:radial-gradient(260px at var(--x,-300px) var(--y,-300px),#a78bfa40,transparent),#ffffff0a;transition:transform .2s,opacity .6s}
+.card p{color:var(--mut);font-size:14px;margin:6px 0 14px}
+.ico{width:66px;height:66px;border-radius:20px;display:grid;place-items:center;font-size:32px;margin-bottom:16px;background:linear-gradient(135deg,var(--c,#7c3aed),#1e1b4b);box-shadow:0 12px 30px -10px var(--c,#7c3aed)}
+.store{display:inline-flex;align-items:center;gap:10px;background:#000;border:1px solid #ffffff55;border-radius:12px;padding:8px 16px;font-weight:600;line-height:1.1}
+.store small{display:block;font-size:10px;font-weight:400}.store svg{width:22px;height:22px;fill:var(--m)}
+.pl{display:block;margin-top:12px;font-size:13px;color:var(--m)}
+.empty{border-style:dashed;text-align:center;opacity:.65}.empty .ico{margin-inline:auto}
+footer{margin-top:80px;padding:30px 0;border-top:1px solid var(--line);text-align:center;color:var(--mut);font-size:13px}
+.hide{opacity:0;transform:translateY(30px)}
+@media(prefers-reduced-motion:reduce){*,body:before{animation:none!important;transition:none!important;scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<canvas id="sky" aria-hidden="true"></canvas>
-<div class="wrap">
-<nav>
-  <b>◆ AIT BENNACER</b>
-  <div><a href="#services">Services</a><a href="#apps">Apps</a><a href="https://github.io">Privacy</a></div>
-</nav>
-
-<header class="hero">
-  <div>
-    <h1>Crafting High-Converting Landing Pages &amp; Smart Mobile Apps</h1>
-    <p>We design and build sleek, privacy-first Android applications, interactive web tools, and conversion-focused landing pages tailored for modern users.</p>
-    <div class="btns">
-      <a class="btn main" href="#apps">Explore Our Apps</a>
-      <a class="btn" href="mailto:support@aitbennacer.app">Contact Studio</a>
-    </div>
-  </div>
-  <div class="demo">
-    <div class="phone" id="phone">
-      <div class="screen on">
-        <h4>Android app. Tap a task</h4>
-        <button class="row"><i></i>Sketch the idea</button>
-        <button class="row"><i></i>Design the screens</button>
-        <button class="row"><i></i>Ship to users</button>
-      </div>
-      <div class="screen">
-        <h4>Landing page</h4>
-        <div class="banner"></div>
-        <div class="row">Fast loading</div>
-        <div class="row">Clear call to action</div>
-      </div>
-      <div class="screen">
-        <h4>Web tool: tip calculator</h4>
-        <label for="bill">Bill amount</label>
-        <input id="bill" type="range" min="0" max="500" value="120">
-        <div class="big" id="tip">12.0</div>
-        <p style="text-align:center">10% tip</p>
-      </div>
-    </div>
-    <div class="tabs">
-      <button aria-pressed="true">App</button>
-      <button aria-pressed="false">Landing</button>
-      <button aria-pressed="false">Web tool</button>
-    </div>
-  </div>
+<div class="w">
+<nav><b>◆ AIT BENNACER</b><div><a href="#services">Services</a><a href="#apps">Apps</a><a href="https://aitbenna.github.io/privacy-policy.html">Privacy</a></div></nav>
+<header>
+<h1>We build apps<br><span class="g">people love</span></h1>
+<p>Privacy-first Android apps, interactive web tools and landing pages. Try the phone below: every tool on it works.</p>
+<a class="btn" href="#apps">Explore Our Apps</a>
 </header>
 
-<section id="services">
-  <h2>What We Build</h2>
-  <div class="grid">
-    <div class="card"><span>📱</span><h3>Android Applications</h3><p>Fast, offline-capable mobile apps with intuitive UI/UX, smart utility tools, and zero unnecessary data tracking.</p></div>
-    <div class="card"><span>🚀</span><h3>High-Converting Landing Pages</h3><p>Modern, responsive product pages and e-commerce storefronts engineered for speed, trust, and maximum conversions.</p></div>
-    <div class="card"><span>⚡</span><h3>Interactive Web Tools</h3><p>Lightweight tools that run in the browser and solve one problem well.</p></div>
-  </div>
-</section>
+<div class="phone"><div class="scr">
+<div class="bar"><span id="clock"></span></div><span class="cam"></span>
+<div class="tool" id="t0"><div class="out" id="out">0</div><div class="keys" id="keys"></div></div>
+<div class="tool" id="t1" hidden><b>Expense tracker</b><input id="name" placeholder="Item" aria-label="Item"><input id="amt" type="number" min="0" placeholder="Amount" aria-label="Amount"><button class="k" id="add">Add expense</button><div class="out" id="total">0.00</div><ul id="list"></ul></div>
+<div class="tool" id="t2" hidden><b>Stopwatch</b><div class="out" id="time" style="text-align:center;margin:80px 0 30px">00:00.0</div><button class="k" id="go">Start / Pause</button><button class="k" id="rst">Reset</button></div>
+<div class="dock"><button aria-pressed="true"><i>🧮</i>Calculator</button><button aria-pressed="false"><i>💰</i>Expenses</button><button aria-pressed="false"><i>⏱️</i>Stopwatch</button></div>
+</div></div>
 
-<section id="apps">
-  <h2>Our Apps</h2>
-  <!-- Replace these two cards with your real apps -->
-  <div class="grid">
-    <div class="card"><h3>Your first app</h3><p>Add a short description and its Google Play link here.</p></div>
-    <div class="card"><h3>Your second app</h3><p>Add a short description and its Google Play link here.</p></div>
-  </div>
-</section>
-
-<footer>
-  <span>© <span id="year">2026</span> AIT BENNACER Studio</span>
-  <a href="mailto:support@aitbennacer.app">support@aitbennacer.app</a>
-</footer>
+<h2 id="services">What We <span class="g">Build</span></h2>
+<div class="grid">
+<div class="card"><div class="ico" style="--c:#0d9488">📱</div><h3>Android Apps</h3><p>Fast, offline-capable apps with clear design, local storage, app lock and reminders.</p></div>
+<div class="card"><div class="ico" style="--c:#7c3aed">🚀</div><h3>Landing Pages & Stores</h3><p>Responsive product pages and online storefronts built for speed, trust and conversions.</p></div>
+<div class="card"><div class="ico" style="--c:#e11d48">⚡</div><h3>Interactive Web Tools</h3><p>Calculators, planners and other browser tools that need no sign-up.</p></div>
 </div>
 
+<h2 id="apps">Our <span class="g">Apps</span></h2>
+<div class="grid" id="appgrid"></div>
+<footer>© 2026 AIT BENNACER Studio · <a href="mailto:elmokhtaraitbennacer@gmail.com">elmokhtaraitbennacer@gmail.com</a> · <a href="https://aitbenna.github.io/privacy-policy.html">Privacy Policy</a></footer>
+</div>
 <script>
-const $ = s => document.querySelectorAll(s);
-const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
-document.getElementById('year').textContent = new Date().getFullYear();
+const $=id=>document.getElementById(id), all=s=>document.querySelectorAll(s);
 
-const tabs = $('.tabs button'), screens = $('.screen');
-tabs.forEach((t, i) => t.onclick = () => {
-  tabs.forEach((x, j) => x.setAttribute('aria-pressed', i === j));
-  screens.forEach((s, j) => s.classList.toggle('on', i === j));
-});
-$('button.row').forEach(r => r.onclick = () => r.classList.toggle('done'));
-document.getElementById('bill').oninput = e =>
-  document.getElementById('tip').textContent = (e.target.value * 0.1).toFixed(1);
+/* EDIT YOUR APPS HERE. link = download URL */
+const apps=[
+ {icon:'📊',color:'#0d9488',name:'BudgetPulse Pro',text:'Income, expenses, budgets and savings goals, stored on your device.',link:'',privacy:'privacy.html'},
+ {icon:'🪁',color:'#7c3aed',name:'SubKite',text:'Track subscriptions and get reminders before renewals and trials end.',link:'',privacy:'subkite-privacy.html'}
+];
+const EMPTY=4;
+const play='<svg viewBox="0 0 24 24"><path d="M6 3l15 9-15 9z"/></svg>';
+$('appgrid').innerHTML=apps.map(a=>`<div class="card"><div class="ico" style="--c:${a.color}">${a.icon}</div><h3>${a.name}</h3><p>${a.text}</p><a class="store" href="${a.link||'#apps'}">${play}<span><small>${a.link?'GET IT ON':'COMING TO'}</small>Google Play</span></a><a class="pl" href="${a.privacy}">Privacy policy →</a></div>`).join('')
+ +'<div class="card empty"><div class="ico">＋</div><h3>Coming Soon</h3><p>A new app is on the way.</p></div>'.repeat(EMPTY);
 
-$('.card').forEach(c => c.onpointermove = e => {
-  const r = c.getBoundingClientRect();
-  c.style.setProperty('--x', e.clientX - r.left + 'px');
-  c.style.setProperty('--y', e.clientY - r.top + 'px');
+const tick=()=>$('clock').textContent=new Date().toLocaleTimeString([],{hour:'2-digit',minute:'2-digit'});tick();setInterval(tick,10000);
+all('.dock button').forEach((b,i)=>b.onclick=()=>all('.dock button').forEach((x,j)=>{x.setAttribute('aria-pressed',i===j);$('t'+j).hidden=i!==j}));
+
+let cur='0',prev=null,op=null,fresh=true;
+const calc=(a,b,o)=>o==='+'?a+b:o==='−'?a-b:o==='×'?a*b:b?a/b:NaN;
+['C','±','%','÷','7','8','9','×','4','5','6','−','1','2','3','+','0','.','⌫','='].forEach(k=>{
+ const b=document.createElement('button');b.textContent=k;$('keys').append(b);
+ b.onclick=()=>{
+  if(k==='C'){cur='0';prev=op=null;fresh=true}
+  else if(/[0-9.]/.test(k)){if(fresh){cur=k==='.'?'0.':k;fresh=false}else if(!(k==='.'&&cur.includes('.')))cur=cur==='0'&&k!=='.'?k:cur+k}
+  else if(k==='±')cur=String(-cur);
+  else if(k==='%')cur=String(cur/100);
+  else if(k==='⌫')cur=cur.slice(0,-1)||'0';
+  else{if(op&&(!fresh||k==='='))cur=String(+calc(prev,+cur,op).toPrecision(12));prev=+cur;op=k==='='?null:k;fresh=true}
+  $('out').textContent=cur;
+ };
 });
 
-const phone = document.getElementById('phone');
-const cv = document.getElementById('sky'), ctx = cv.getContext('2d');
-let mouse = {x: -999, y: -999}, dots = [];
-function size() {
-  cv.width = innerWidth; cv.height = innerHeight;
-  dots = Array.from({length: Math.min(90, innerWidth / 14)}, () => ({
-    x: Math.random() * cv.width, y: Math.random() * cv.height,
-    vx: Math.random() * .4 - .2, vy: Math.random() * .4 - .2
-  }));
-  if (still) draw();
+let items=[];try{items=JSON.parse(localStorage.getItem('exp'))||[]}catch(e){}
+function show(){
+ $('list').textContent='';
+ items.forEach(([n,v])=>{const li=document.createElement('li');li.append(n,Object.assign(document.createElement('span'),{textContent:v.toFixed(2)}));$('list').append(li)});
+ $('total').textContent=items.reduce((s,i)=>s+i[1],0).toFixed(2);
+ try{localStorage.setItem('exp',JSON.stringify(items))}catch(e){}
 }
-function line(a, b, max) {
-  const d = Math.hypot(a.x - b.x, a.y - b.y);
-  if (d > max) return;
-  ctx.strokeStyle = `rgba(52,211,153,${(1 - d / max) * .35})`;
-  ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
-}
-function draw() {
-  ctx.clearRect(0, 0, cv.width, cv.height);
-  ctx.fillStyle = '#60a5fa88';
-  dots.forEach((d, i) => {
-    if (!still) { d.x = (d.x + d.vx + cv.width) % cv.width; d.y = (d.y + d.vy + cv.height) % cv.height; }
-    ctx.fillRect(d.x, d.y, 2, 2);
-    dots.slice(i + 1).forEach(o => line(d, o, 110));
-    line(d, mouse, 170);
-  });
-  if (!still) requestAnimationFrame(draw);
-}
-addEventListener('resize', size);
-addEventListener('pointermove', e => {
-  mouse = {x: e.clientX, y: e.clientY};
-  if (still) return;
-  const x = e.clientX / innerWidth - .5, y = e.clientY / innerHeight - .5;
-  phone.style.transform = `rotateY(${x * 18}deg) rotateX(${-y * 12}deg)`;
+$('add').onclick=()=>{const v=+$('amt').value;if(v>0){items.unshift([$('name').value||'Expense',v]);$('name').value=$('amt').value='';show()}};
+show();
+
+let ms=0,t=null,last;
+const paint=()=>$('time').textContent=new Date(ms).toISOString().slice(14,21);
+$('go').onclick=()=>{if(t){clearInterval(t);t=null}else{last=Date.now();t=setInterval(()=>{const n=Date.now();ms+=n-last;last=n;paint()},100)}};
+$('rst').onclick=()=>{ms=0;last=Date.now();paint()};
+
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.remove('hide')}));
+all('.card').forEach(c=>{
+ c.classList.add('hide');io.observe(c);
+ c.onpointermove=e=>{const r=c.getBoundingClientRect();c.style.setProperty('--x',e.clientX-r.left+'px');c.style.setProperty('--y',e.clientY-r.top+'px')};
 });
-size();
-if (!still) draw();
 </script>
 </body>
 </html>
