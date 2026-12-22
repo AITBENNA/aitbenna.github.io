@@ -134,7 +134,7 @@ function page(a){return `
 <section class="box"><div class="head">${icon(a,'big')}<div><h1>${a.name}</h1><h3>AIT BENNACER Studio</h3><p>${a.status}</p></div></div>
 <div class="stats">${[['Size',a.size],['Version',a.version],['Android',a.android],['Age',a.age]].map(([k,v])=>`<div><strong>${v}</strong><span>${k}</span></div>`).join('')}</div>
 ${stores(a)}</section>
-<section><h2><i data-lucide="smartphone"></i> On a phone</h2><div class="shots">${Array.from({length:a.shots},(_,i)=>`<button class="shot"><img src="images/${a.id}/${i+1}.jpg" alt="${a.name} screen ${i+1}" onerror="this.replaceWith('Screenshot ${i+1}')"></button>`).join('')}</div></section>
+<section><h2><i data-lucide="smartphone"></i> On a phone</h2><div class="shots">${Array.from({length:a.files?a.files.length:a.shots},(_,i)=>`<button class="shot"><img src="images/${a.id}/${a.files?a.files[i]:(i+1)+'.jpg'}" alt="${a.name} screen ${i+1}" onerror="this.replaceWith('Screenshot ${i+1}')"></button>`).join('')}</div></section>
 ${a.id==='budgetpulse'?'<section><h2><i data-lucide="file-image"></i> Exported summary card</h2><button class="shot report"><img src="images/budgetpulse-report.png" alt="BudgetPulse Pro exported summary" onerror="this.closest(&quot;section&quot;).remove()"></button></section>':''}
 ${a.article&&a.article.length?`<section class="box"><h2><i data-lucide="newspaper"></i> Article</h2>${[].concat(a.article).map(t=>`<p>${t}</p>`).join('')}</section>`:''}
 <section class="box"><h2><i data-lucide="info"></i> About this app</h2><p>${a.about}</p><ul>${a.features.map(f=>`<li>${f}</li>`).join('')}</ul></section>
