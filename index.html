@@ -68,6 +68,70 @@ nav svg,h2 svg{width:18px;height:18px;vertical-align:-3px}.links{flex-wrap:wrap}
 :root[data-theme] .intro p,.intro small{color:#cbd5e1}
 body{overflow-x:hidden}
 @media(max-width:600px){nav{padding:8px 12px}.brand{width:100%;text-align:center}.links{width:100%;justify-content:space-between;gap:6px;font-size:12px;flex-wrap:nowrap}.drop>button{padding:5px 8px;white-space:nowrap}.menu{right:auto;left:50%;transform:translateX(-50%)}}
+.values{padding:72px 0 8px;text-align:center}.values h2{font-size:clamp(24px,4vw,34px);margin-bottom:28px}
+.values .grid{gap:22px}.why{padding:30px 22px;transition:.2s}.why:hover{transform:translateY(-4px);border-color:var(--gl)}
+.why svg{width:34px;height:34px;color:var(--gold)}.why h3{margin:12px 0 6px;font-size:17px}
+#contact{margin-top:56px;padding:32px 22px;text-align:center}
+.mock{position:relative;width:min(300px,76vw);aspect-ratio:540/1096;border:9px solid #10131c;outline:2px solid #8b95ad;border-radius:42px;overflow:hidden;background:#05070e;cursor:pointer;animation:sway 8s ease-in-out infinite alternate}
+.mock video{width:100%;height:100%;object-fit:cover;display:block}
+.splash{position:absolute;inset:0;display:flex;flex-direction:column;gap:16px;align-items:center;justify-content:center;background:#05070e;color:#fff;animation:gone .6s 2.4s forwards;pointer-events:none}
+.splash .icon{animation:pop 1.2s cubic-bezier(.2,1.5,.4,1) both;box-shadow:0 0 50px #10b981aa}
+@keyframes pop{from{transform:scale(0) rotate(-90deg)}}
+@keyframes gone{to{opacity:0;transform:scale(1.3);visibility:hidden}}
+@keyframes sway{from{transform:rotateY(-13deg) rotateX(3deg)}to{transform:rotateY(13deg) translateY(-10px)}}
+@media(prefers-reduced-motion:reduce){.mock{animation:none}}
+.stagehome{display:flex;justify-content:center;perspective:1200px;padding:36px 0 48px}
+.rp{position:relative;width:min(290px,72vw);aspect-ratio:540/1140;cursor:pointer;transform-style:preserve-3d}
+.rp.on{animation:sway 8s ease-in-out infinite alternate}
+.body{position:absolute;inset:0;border:8px solid #0b0d12;border-radius:44px;background:#05070e;box-shadow:0 0 0 2px #9aa3b8,0 0 0 4px #30364a,0 30px 40px #0007;opacity:0;transition:opacity .5s;overflow:hidden}
+.rp.built .body{opacity:1}
+.rp::before,.rp::after{content:'';position:absolute;width:4px;background:#6b7388;border-radius:3px;opacity:0;transition:.5s}
+.rp::before{left:-12px;top:18%;height:16%}.rp::after{right:-12px;top:27%;height:10%}.rp.built::before,.rp.built::after{opacity:1}
+.body canvas{width:100%;height:calc(100% - 22px);margin-top:22px;object-fit:cover;display:block}
+.body::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,#ffffff1f,transparent 32%);pointer-events:none}
+.bar{position:absolute;left:0;bottom:0;height:3px;width:0;background:linear-gradient(90deg,#10b981,#f5c563)}
+.cam{position:absolute;top:7px;left:calc(50% - 6px);width:12px;height:12px;border-radius:50%;background:#000;box-shadow:inset 0 0 3px #46f}
+.intro2{position:absolute;inset:0;display:flex;flex-direction:column;gap:18px;align-items:center;justify-content:center;background:#05070e;color:#fff;font-size:20px;transition:opacity .6s}
+.intro2 img{width:110px;border-radius:26px;box-shadow:0 0 50px #10b981aa}
+.intro2 img,.intro2 b{opacity:0;transform:scale(.3);transition:.7s cubic-bezier(.2,1.5,.4,1)}
+.intro2.show img,.intro2.show b{opacity:1;transform:none}.intro2.show b{transition-delay:.4s}
+.intro2.done{opacity:0;pointer-events:none}
+.shards{position:absolute;inset:0;display:grid;grid-template-columns:repeat(5,1fr);grid-template-rows:repeat(10,1fr);transition:opacity .5s}
+.shards i{background:linear-gradient(135deg,#9aa3b8,#1b2030 45%,#10b981);border-radius:3px}
+.rp.built .shards{opacity:0;pointer-events:none}
+.stagehome{flex-direction:column;align-items:center;gap:36px}
+.dl{width:min(360px,100%);text-align:center}.dl .meta{display:flex;justify-content:space-around}.dl .meta span{display:block;font-size:12px;color:var(--muted)}
+.dl .stores{flex-direction:column;gap:10px}.dl .store{width:100%;justify-content:flex-start}.dl:empty{display:none}
+#homeDemo{gap:40px}.stagehome{display:flex}#homeDemo>.stagehome{width:100%}
+/* ===== Theme tokens: every surface follows the mode button ===== */
+:root{--bg:#05070e;--card:#0e1424;--soft:#151d31;--shadow:0 14px 34px #0007;--scene:radial-gradient(circle at 50% 35%,#16224a,#030510 70%)}
+:root[data-theme=light]{--bg:#eef2fb;--card:#fff;--soft:#f3f6fd;--shadow:0 14px 30px #26345c1f;--scene:radial-gradient(circle at 50% 35%,#fff,#dfe8ff 75%)}
+body{background:var(--bg);color:var(--text);transition:background .4s,color .4s}
+header,:root[data-theme=light] header{background:color-mix(in srgb,var(--bg) 86%,transparent);backdrop-filter:blur(14px);border-bottom:0}
+nav{flex-direction:column;padding:10px 12px;gap:10px}
+.brand{font-size:17px;letter-spacing:.04em}
+.links{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:8px;width:min(520px,100%);font-size:12px}
+.links>a,.links>#theme,.drop>button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;width:100%;height:58px;padding:0 4px;border-radius:18px;border:1px solid var(--gl);background:linear-gradient(160deg,var(--soft),var(--card));box-shadow:var(--shadow);color:var(--text);font-weight:700;white-space:nowrap;transition:.2s}
+.links>a:hover,.links>#theme:hover,.drop.open>button{transform:translateY(-2px);border-color:var(--gold);color:var(--gold)}
+.links svg{width:20px;height:20px;color:var(--gold)}
+.drop{position:static}.menu{left:0;right:0;width:auto;transform:none;box-shadow:var(--shadow);background:var(--card)}
+#theme::after{content:'Light'}:root[data-theme=light] #theme::after{content:'Dark'}
+:root[data-theme=dark] #theme .lucide-moon,:root[data-theme=light] #theme .lucide-sun{display:none}
+.cosmos{width:100%;margin:8px 0 0;height:74vh;min-height:440px;border-radius:32px;border:1px solid var(--gl);background:var(--scene);box-shadow:var(--shadow),inset 0 0 60px #5b8cff22}
+.intro{color:var(--text);bottom:84px}.intro h1{text-shadow:0 0 26px #5b8cff66}
+.intro p,.intro small,:root[data-theme] .intro p,:root[data-theme=light] .intro small{color:var(--muted)}
+.chips{position:absolute;left:10px;right:10px;bottom:16px;display:flex;justify-content:center;gap:8px}
+.chips button{padding:8px 14px;border-radius:99px;border:1px solid var(--gl);background:color-mix(in srgb,var(--card) 75%,transparent);color:var(--text);font-size:12px;font-weight:700}
+.chips button.on{background:var(--gold);color:var(--bg)}
+.box{background:linear-gradient(160deg,var(--card),var(--soft));border-radius:26px;box-shadow:var(--shadow)}
+.store,:root[data-theme=light] .store{background:var(--soft);color:var(--text);border:1px solid var(--gl);border-radius:18px}
+.store.soon{border-style:dashed;opacity:.75}
+.store small,:root[data-theme=light] .store small{color:var(--muted)}
+p,dd,ul,:root[data-theme=light] p{color:var(--muted)}
+:root[data-theme=light] .body{box-shadow:0 0 0 2px #7b849b,0 0 0 4px #c9d0e2,0 28px 40px #26345c40}
+.cosmos{display:flex;flex-direction:column;height:auto;min-height:0;margin:0;padding:8px 0 24px;border:0;border-radius:0;background:none;box-shadow:none;overflow:visible}
+#space{width:100%;height:clamp(340px,64vh,680px);touch-action:pan-y}
+.intro{position:static}
 </style>
 </head>
 <body>
@@ -76,15 +140,22 @@ body{overflow-x:hidden}
   <div class="links">
     <a href="#home"><i data-lucide="home"></i> Home</a>
     <div class="drop" id="drop"><button id="dropBtn" aria-expanded="false"><i data-lucide="layout-grid"></i> Our apps ▾</button><div class="menu" id="menu"></div></div>
-    <a href="#contact"><i data-lucide="mail"></i> Contact</a><button id="theme" aria-label="Toggle dark mode"><i data-lucide="sun-moon"></i></button>
+    <a href="#contact"><i data-lucide="mail"></i> Contact</a><button id="theme" aria-label="Toggle dark mode"><i data-lucide="sun"></i><i data-lucide="moon"></i></button>
   </div>
 </nav></header>
 
 <main class="wrap">
 <div id="home"><section class="cosmos">
   <canvas id="space"></canvas>
-  <div class="intro"><h1>AIT BENNACER</h1><p>Ideas, turned into light.</p><small>Touch to shatter the universe</small></div>
-</section></div>
+  <div class="intro"><h1>AIT BENNACER</h1><p>Ideas, turned into light.</p></div>
+</section>
+<section class="stagehome" id="homeDemo"></section>
+  <section class="values"><h2>What we care about</h2><div class="grid">
+    <div class="box why"><i data-lucide="shield-check"></i><h3>Privacy in plain words</h3><p>Each app has a page that explains how it treats your data.</p></div>
+    <div class="box why"><i data-lucide="sparkles"></i><h3>Thoughtful design</h3><p>Clear screens that make everyday tasks simple.</p></div>
+    <div class="box why"><i data-lucide="mail"></i><h3>Direct support</h3><p>Questions and feedback reach us by email.</p></div>
+  </div></section>
+</div>
 <div id="page" hidden></div>
 <section id="contact" class="box">
   <h2><i data-lucide="mail"></i> Contact and support</h2>
@@ -98,13 +169,11 @@ body{overflow-x:hidden}
 <script>
 // EDIT HERE: put your real links, sizes and policy paths. An empty link shows "Coming soon".
 const APPS=[
-{id:'budgetpulse',name:'BudgetPulse Pro',initials:'BP',short:'Offline budget tracker',status:'Published on Amazon Appstore',pkg:'com.budgetpulse.pro',version:'1.1',size:'11 MB',age:'18+',android:'6.0+',amazon:'https://www.amazon.com/dp/B0HVKF68X8',google:'',apk:'',policy:'https://aitbenna.github.io/privacy-policy/',shots:19,
-about:'A free Android budget tracker that runs on your phone, with no login or bank credentials. Version 1.1 (December 21, 2026) brings speed gains, layout polish and bug fixes.',
+{id:'budgetpulse',demo:304,name:'BudgetPulse Pro',initials:'BP',short:'Offline budget tracker',status:'Published on Amazon Appstore',pkg:'com.budgetpulse.pro',version:'1.1',size:'11 MB',age:'18+',android:'6.0+',amazon:'https://www.amazon.com/dp/B0HVKF68X8',google:'',apk:'https://github.com/AITBENNA/aitbenna.github.io/releases/download/v1.1.0/app-release.apk',policy:'https://aitbenna.github.io/privacy-policy/',shots:19,
+about:'A free, open-source Android budget tracker that runs on your phone, with no login or bank credentials. Version 1.1 (December 21, 2026) brings speed gains, layout polish and bug fixes.',
 features:['Pulse: daily spend allowance, balance, income, expenses, category donut chart, 7-day bars and searchable ledger filters','Quick Entry: built-in calculator, notes, date picker, repeating deposits and custom categories','Analytics: ten category progress bars; forecast insights and PNG, PDF, XLS, DOC or CSV exports unlock by watching an ad','Bills and Savings: bill countdowns, split calculator, purchase impact test, three free envelopes and three savings challenges','Settings: seven currencies, light and dark themes, PIN, biometric unlock and factory reset'],
 privacy:{'Policy effective date':'December 16, 2026','On-device records':'Your entries stay in local phone storage and are not sent to developer servers. No bank passwords are needed.','Security':'The optional PIN is stored hashed. PIN and biometric checks happen on your device; the developer never receives them.','Advertising (Google AdMob)':'Google and its partners process device advertising ID, IP address (approximate location), app interactions and diagnostics to serve, measure and protect ads. Data is encrypted in transit. We do not sell personal data.','Your choices':'Users in the EEA, UK and Switzerland are asked for consent where required and can change it in app settings. You can reset or delete your Advertising ID in Android settings.','Deleting data':'Clearing app storage or uninstalling erases your entries permanently.','Children':'The app is not directed to children under 13.','Android permissions (12)':'Ad ID, ad attribution and ad topics, plus nine others covering network access, boot notices, foreground work, alerts, wake lock and biometric checks.'}},
-{id:'subkite',name:'SubKite',initials:'SK',short:'Subscriptions, bills and reminders, stored locally',status:'In review on Amazon',pkg:'com.subkite.pro',version:'1.0',size:'— MB',age:'18+',android:'6.0+',amazon:'',google:'',apk:'',policy:'/subkite-privacy/',shots:11,
-files:['Screenshot_2026-12-22-22-34-11-201_com.subkite.pro.jpg','Screenshot_2026-12-22-22-34-15-430_com.subkite.pro.jpg','Screenshot_2026-12-22-22-34-21-707_com.subkite.pro.jpg','Screenshot_2026-12-22-22-34-25-957_com.subkite.pro.jpg','Screenshot_2026-12-22-22-34-31-575_com.subkite.pro.jpg','Screenshot_2026-12-22-22-34-35-023_com.subkite.pro.jpg','Screenshot_2026-12-22-22-34-44-899_com.subkite.pro.jpg','Screenshot_2026-12-22-22-34-51-072_com.subkite.pro.jpg','Screenshot_2026-12-22-22-36-33-963_com.subkite.pro.jpg','Screenshot_2026-12-22-22-36-50-248_com.subkite.pro.jpg','IMG-20261222-WA0062.jpg'],
-article:['SubKite keeps weekly, monthly and yearly subscriptions, recurring bills and free-trial end dates in one private dashboard on your Android phone.','Track upcoming renewals with local alerts, browse a catalog of 110 digital services or add custom entries, and export clean financial summary cards directly on your device.'],
+{id:'subkite',demo:294,name:'SubKite',initials:'SK',short:'Subscriptions, bills and reminders, stored locally',status:'Published on Amazon Appstore',pkg:'com.subkite.pro',version:'1.0',size:'11 MB',age:'18+',android:'6.0+',amazon:'https://www.amazon.com/dp/B0HX61MBTG',google:'',apk:'https://github.com/AITBENNA/aitbenna.github.io/releases/download/subkite-v1.0.0/app-release.apk',policy:'/subkite-privacy/',shots:6,
 about:'A personal assistant for recurring subscriptions, monthly and yearly bills and free-trial end dates, with a renewal calendar and smart saving suggestions.',
 features:['Weekly, monthly and yearly spending with a clear budget bar','Catalog of 110 digital services, plus custom entries','Renewal calendar with local reminders','Smart advisor for rotating streaming services or switching to yearly billing','PIN and biometric lock; export to PNG, PDF, Excel, Word and CSV'],
 privacy:{'Data storage':'Subscriptions, amounts and notes stay on your phone and are not sent to our servers.','App lock':'Your PIN is stored locally in encrypted form. Biometric data is not shared with anyone.','Advertising':'Shows ads through Google AdMob, with privacy choices and advertising ID reset.'}},
@@ -128,13 +197,14 @@ amazon:'<svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"
 apk:'<svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" fill="#10B981"/><path d="M12 6v11m-4-4 4 4 4-4" fill="none" stroke="#062118" stroke-width="2"/></svg>'};
 const store=(url,key,name)=>{
  const inner=`${SVG[key]}<span><small>${url?(key==='apk'?'Direct download':'Get it on'):'Coming soon'}</small>${name}</span>`;
- return url?`<a class="store" href="${url}" target="_blank" rel="noopener">${inner}</a>`:`<span class="store soon">${inner}</span>`};
+ return url?`<a class="store" href="${url}" ${key==='apk'?'download':'target="_blank" rel="noopener"'}>${inner}</a>`:`<span class="store soon">${inner}</span>`};
 const stores=a=>`<div class="stores">${store(a.google,'google','Google Play')}${store(a.amazon,'amazon','Amazon Appstore')}${store(a.apk,'apk','Android APK')}</div>`;
 function page(a){return `
 <section class="box"><div class="head">${icon(a,'big')}<div><h1>${a.name}</h1><h3>AIT BENNACER Studio</h3><p>${a.status}</p></div></div>
 <div class="stats">${[['Size',a.size],['Version',a.version],['Android',a.android],['Age',a.age]].map(([k,v])=>`<div><strong>${v}</strong><span>${k}</span></div>`).join('')}</div>
 ${stores(a)}</section>
-<section><h2><i data-lucide="smartphone"></i> On a phone</h2><div class="shots">${Array.from({length:a.files?a.files.length:a.shots},(_,i)=>`<button class="shot"><img src="images/${a.id}/${a.files?a.files[i]:(i+1)+'.jpg'}" alt="${a.name} screen ${i+1}" onerror="this.replaceWith('Screenshot ${i+1}')"></button>`).join('')}</div></section>
+${a.demo?'<section class="stagehome" id="appDemo"></section>':''}
+<section><h2><i data-lucide="smartphone"></i> On a phone</h2><div class="shots">${Array.from({length:a.shots},(_,i)=>`<button class="shot"><img src="images/${a.id}/${i+1}.jpg" alt="${a.name} screen ${i+1}" onerror="this.replaceWith('Screenshot ${i+1}')"></button>`).join('')}</div></section>
 ${a.id==='budgetpulse'?'<section><h2><i data-lucide="file-image"></i> Exported summary card</h2><button class="shot report"><img src="images/budgetpulse-report.png" alt="BudgetPulse Pro exported summary" onerror="this.closest(&quot;section&quot;).remove()"></button></section>':''}
 ${a.article&&a.article.length?`<section class="box"><h2><i data-lucide="newspaper"></i> Article</h2>${[].concat(a.article).map(t=>`<p>${t}</p>`).join('')}</section>`:''}
 <section class="box"><h2><i data-lucide="info"></i> About this app</h2><p>${a.about}</p><ul>${a.features.map(f=>`<li>${f}</li>`).join('')}</ul></section>
@@ -150,6 +220,7 @@ function route(){
  const t=!a&&h&&h!=='home'&&document.getElementById(h);
  t?t.scrollIntoView():scrollTo(0,0);
  window.lucide&&lucide.createIcons();
+ const ad=$('#appDemo');ad&&mountPhone(ad,[a]);
 }
 addEventListener('hashchange',route);route();
 
@@ -179,21 +250,50 @@ const mono=(()=>{const c=document.createElement('canvas');c.width=c.height=120;c
  return()=>{const a=q[R()*q.length|0]||[0,0];return[a[0],a[1],(R()-.5)*.3]}})();
 const shapes=[galaxy,sphere,phone,mono].map(f=>Array.from({length:N},(_,i)=>f(i)));
 const pts=shapes[0].map(a=>({x:a[0]*4,y:a[1]*4,z:a[2]*4,vx:0,vy:0,vz:0}));
-let step=0,t=0,px=0,py=0;
+let zoom=0,step=0,t=0,px=0,py=0;
 if(!calm)setInterval(()=>step++,5500);
 cv.onpointermove=e=>{const b=cv.getBoundingClientRect();px=(e.clientX-b.left)/b.width-.5;py=(e.clientY-b.top)/b.height-.5};
 cv.onpointerdown=()=>{for(const p of pts){p.vx+=(R()-.5)*.35;p.vy+=(R()-.5)*.35;p.vz+=(R()-.5)*.35}step++};
 (function draw(){
  requestAnimationFrame(draw);if($('#home').hidden)return;
  const w=cv.clientWidth,h=cv.clientHeight;if(cv.width!==w||cv.height!==h){cv.width=w;cv.height=h}
- g.globalCompositeOperation='source-over';g.fillStyle='rgba(2,3,10,.28)';g.fillRect(0,0,w,h);
- g.globalCompositeOperation='lighter';
- const k=step%4,S=shapes[k],s=Math.min(w,h)*.38;if(!calm)t+=.006;
+ const lt=document.documentElement.dataset.theme==='light';g.globalCompositeOperation='destination-out';g.fillStyle='rgba(0,0,0,.3)';g.fillRect(0,0,w,h);
+ g.globalCompositeOperation=lt?'source-over':'lighter';
+ const k=step%4,S=shapes[k],fit=Math.min(w,h)*.42/[1.55,1.15,1.35,1.35][k];zoom+=(fit-zoom)*.04;const s=zoom;if(!calm)t+=.006;
  const ry=(k<2?t:Math.sin(t*2)*.5)+px,rx=(k==0?.9:0)+py*.8,cy=Math.cos(ry),sy=Math.sin(ry),cx=Math.cos(rx),sx=Math.sin(rx);
  pts.forEach((p,i)=>{for(const[c,v,n]of[['x','vx',0],['y','vy',1],['z','vz',2]]){p[v]=(p[v]+(S[i][n]-p[c])*.012)*.9;p[c]+=p[v]}
   const x=p.x*cy-p.z*sy,z=p.z*cy+p.x*sy,y=p.y*cx-z*sx,d=z*cx+p.y*sx,f=3/Math.max(.6,3-d),r=1.6*f;
-  g.fillStyle=['#f5c563','#10b981','#5b8cff','#e879f9'][(i+k)%4];g.fillRect(w/2+x*s*f,h*.44+y*s*f,r,r)});
+  g.fillStyle=(lt?['#b45309','#047857','#1d4ed8','#a21caf']:['#f5c563','#10b981','#5b8cff','#e879f9'])[(i+k)%4];g.fillRect(w/2+x*s*f,h*.5+y*s*f,r,r)});
 })();
+
+// Phone demo for any app that has demo:<number of frames> (sheets in images/<id>/demo/)
+function mountPhone(host,apps){
+ const media=p=>typeof M!=='undefined'&&M[p]||p,wait=ms=>new Promise(r=>setTimeout(r,ms));
+ host.innerHTML=`<div class="rp"><div class="shards">${'<i></i>'.repeat(50)}</div><div class="body"><canvas width="360" height="730"></canvas><div class="intro2"><img alt=""><b></b></div><i class="cam"></i><span class="bar"></span></div></div><div class="box dl"></div>`;
+ const q=c=>host.querySelector(c),rp=q('.rp'),g=q('canvas').getContext('2d'),intro=q('.intro2');
+ let seen=false,paused=false;
+ new IntersectionObserver(([e])=>seen=e.isIntersecting,{threshold:.25}).observe(rp);
+ rp.onclick=()=>paused=!paused;
+ (async()=>{
+  while(!seen){if(!host.isConnected)return;await wait(200)}
+  host.querySelectorAll('.shards i').forEach(d=>d.animate([{transform:`translate3d(${(Math.random()-.5)*600}px,${(Math.random()-.5)*700}px,${Math.random()*500-200}px) rotate(${Math.random()*720}deg)`,opacity:0},{transform:'none',opacity:1}],{duration:1500,delay:Math.random()*500,easing:'cubic-bezier(.2,.8,.2,1)',fill:'both'}));
+  await wait(2100);rp.classList.add('built','on');
+  for(let n=0;host.isConnected;n++){
+   const a=apps[n%apps.length];
+   q('.dl').innerHTML=`<div class="meta"><div><strong>${a.size}</strong><span>File size</span></div><div><strong>${a.version}</strong><span>Version</span></div></div>${stores(a)}`;
+   const sheets=Array.from({length:Math.ceil(a.demo/20)},(_,i)=>{const im=new Image();im.src=media(`images/${a.id}/demo/${i}.jpg`);return im});
+   q('.intro2 img').src=media(`images/${a.id}/icon.png`);q('.intro2 b').textContent=a.name;
+   intro.classList.remove('done');await wait(300);intro.classList.add('show');await wait(2300);intro.classList.add('done');
+   for(let f=0;f<a.demo&&host.isConnected;){
+    const im=sheets[f/20|0];
+    if(seen&&!paused&&im.complete&&im.naturalWidth){g.drawImage(im,f%5*360,(f%20/5|0)*730,360,730,0,0,360,730);f++;q('.bar').style.width=f/a.demo*100+'%'}
+    await wait(100);
+   }
+   intro.classList.remove('show');
+  }
+ })();
+}
+APPS.filter(a=>a.demo).forEach(a=>{const c=document.createElement('div');c.className='stagehome';$('#homeDemo').appendChild(c);mountPhone(c,[a])});
 </script>
 </body>
 </html>
