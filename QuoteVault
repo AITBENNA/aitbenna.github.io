@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — QuoteVault</title>
+  <style>
+    :root {
+      --bg: #f3f6fb;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #1d5ce5;
+      --ok-bg: #ecfdf5;
+      --ok-border: #10b981;
+      --ok-text: #065f46;
+      --border: #e2e8f0;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b101a;
+        --card: #141c2b;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --accent: #60a5fa;
+        --ok-bg: #0f2922;
+        --ok-border: #10b981;
+        --ok-text: #6ee7b7;
+        --border: #233046;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 28px 16px 56px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 32px 28px;
+      box-shadow: 0 12px 32px rgba(15, 23, 42, 0.06);
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 1.9rem;
+      line-height: 1.25;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 20px;
+    }
+    .badge {
+      background: var(--ok-bg);
+      border: 1px solid var(--ok-border);
+      color: var(--ok-text);
+      border-radius: 14px;
+      padding: 14px 16px;
+      font-weight: 600;
+      margin-bottom: 24px;
+    }
+    h2 {
+      margin-top: 28px;
+      margin-bottom: 10px;
+      font-size: 1.2rem;
+      color: var(--accent);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+    }
+    ul {
+      padding-left: 20px;
+      margin: 8px 0 14px;
+    }
+    li { margin-bottom: 6px; }
+    a { color: var(--accent); }
+    code {
+      background: rgba(148, 163, 184, 0.16);
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 0.9em;
+    }
+    footer {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <h1>Privacy Policy for QuoteVault</h1>
+    <p class="meta">
+      <strong>Effective Date:</strong> December 30, 2026 &nbsp;|&nbsp;
+      <strong>Last Updated:</strong> December 30, 2026 &nbsp;|&nbsp;
+      <strong>Developer Contact:</strong>
+      <a href="mailto:elmokhtaraitbennacer@gmail.com">elmokhtaraitbennacer@gmail.com</a>
+    </p>
+
+    <div class="badge">
+      On-Device Privacy Guarantee: QuoteVault does not operate developer-owned servers or user accounts.
+      Your estimates, quotes, bids, invoices, client records, photos, W-9 files, private profile fields,
+      PIN hash, biometric settings, and security question answer remain strictly on your device.
+    </div>
+
+    <h2>1. Overview</h2>
+    <p>
+      This Privacy Policy explains how <strong>QuoteVault</strong> ("the App"), developed and maintained by
+      Elmokhtar Ait Bennacer ("we," "us," or "our"), handles information when you use our Android application.
+      QuoteVault is built as an offline-first estimate, quote, bid, invoice, loyal-client payment-plan, and job
+      document workspace with no required login and no developer cloud storage.
+    </p>
+
+    <h2>2. Information Stored Strictly on Your Device</h2>
+    <p>
+      All records you create, import, or attach inside QuoteVault are stored locally on your Android device
+      inside the App's private Room SQLite database, app storage directories, and encrypted local preferences:
+    </p>
+    <ul>
+      <li><strong>Business Profile &amp; Eye-Masked Private Fields:</strong> Business name, logo, address, email, phone, website, default signature, QR payment image, preferred payment instructions (such as ACH, Zelle, Venmo, Cash App, Check, Cash, or PayPal), and sensitive fields masked behind the eye toggle (such as Tax ID / EIN / TIN, state license numbers, bank/routing details, payment handles, and private notes).</li>
+      <li><strong>Estimates, Quotes, Bids &amp; Invoices:</strong> Proposal types (Estimate, Quote, Bid, Proposal), Good/Better/Best option tiers, validity dates, trade sections, exclusions, retainage/holdback values, creditable site-visit fees, change orders (additions, credits, and schedule impact), saved service/material items, hidden material cost/markup rates, and warranty or lien-waiver template drafts.</li>
+      <li><strong>Clients, Loyal-Client Payment Plans &amp; Dated Archives:</strong> Client contact details, loyal-client flags, deposits, installment schedules, collection timestamps, receipt references, and archived collection statements.</li>
+      <li><strong>Expenses, Mileage, Time Tracking &amp; Subcontractor W-9 Records:</strong> Per-job expenses, receipt images, before/after job photos, manual business mileage logs (entered manually without background GPS tracking), job timer sessions, and subcontractor W-9 status and attached local files.</li>
+      <li><strong>Saved &amp; Exported Files:</strong> Generated PDF, PNG, CSV, XLSX, DOCX, JSON backup, thermal receipt, and ZIP job closeout files indexed in <em>Tools &rarr; Storage &amp; Saved Files</em> with file name, issue date, and disk size.</li>
+    </ul>
+    <p>
+      We do not collect, access, sell, rent, or receive any of the records listed above.
+    </p>
+
+    <h2>3. App Lock, Biometrics, Eye-Toggle Vault &amp; Factory Reset</h2>
+    <ul>
+      <li><strong>PIN &amp; Security Question:</strong> If you enable the optional PIN lock or unlock eye-masked private fields, your PIN and normalized security question answer are stored locally as salted cryptographic hashes (<code>SHA-256</code>) inside Android encrypted local storage (<code>EncryptedSharedPreferences</code>). Plaintext PINs and answers are never saved and never sent to any external server.</li>
+      <li><strong>Fingerprint / Biometric Unlock:</strong> Biometric authentication is handled solely by Android via <code>BiometricPrompt</code>. QuoteVault never accesses, stores, or transmits raw fingerprint or biometric data.</li>
+      <li><strong>In-App Factory Reset:</strong> If you forget both your PIN and security answer (or trigger Factory Reset in Settings), confirming the red warning dialog permanently erases the local database, cached photos, generated files, preferences, and encrypted lock keys on your device.</li>
+    </ul>
+
+    <h2>4. On-Device Smart Assistant, Voice Dictation &amp; Local Notifications</h2>
+    <ul>
+      <li><strong>Local Smart Fill &amp; Document Audit:</strong> Text parsing, local rate memory suggestions, and pre-send checks execute locally on your phone against your on-device database without uploading your documents to developer AI servers.</li>
+      <li><strong>Voice Input:</strong> When you tap a microphone icon, QuoteVault launches your device's built-in Android speech recognition service, governed by your device and operating system settings.</li>
+      <li><strong>Local Scheduled Alerts:</strong> Job reminders and payment-plan / overdue invoice notifications (including the inline <em>Collected</em> notification button) are scheduled locally on your device via Android notification and alarm services.</li>
+    </ul>
+
+    <h2>5. Third-Party Advertising (Google AdMob)</h2>
+    <p>
+      QuoteVault is free to use without subscriptions and displays ads through <strong>Google AdMob</strong>
+      (Google Mobile Ads SDK). While your documents, clients, photos, and lock credentials stay strictly on your
+      device, Google AdMob may automatically collect and process standard advertising and diagnostic information
+      under Google's policies, including:
+    </p>
+    <ul>
+      <li>Device and network metadata (such as IP address, device model, OS version, language, and coarse region).</li>
+      <li>Advertising identifiers (such as the Android Advertising ID, subject to your device settings and consent choices).</li>
+      <li>Ad interaction and diagnostic events (impressions, clicks, rewarded ad completions, and performance telemetry).</li>
+    </ul>
+    <p>
+      Where required by law, consent choices are presented through Google's User Messaging Platform (UMP).
+      For details, see
+      <a href="https://google.com" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>
+      and
+      <a href="https://google.com" target="_blank" rel="noopener noreferrer">How Google uses information from sites or apps that use our services</a>.
+    </p>
+    <h2>6. Device Permissions &amp; User-Initiated Sharing</h2>
+    <ul>
+      <li><strong>Notifications &amp; Scheduled Alarms:</strong> Used only to deliver local job reminders and payment-plan / overdue invoice alerts you create.</li>
+      <li><strong>Camera, Photo &amp; File Picker:</strong> Used only when you choose to add a logo, QR payment image, before/after job photo, receipt photo, W-9 file, or restore a local JSON backup.</li>
+      <li><strong>Biometric Hardware:</strong> Used only when you enable fingerprint or biometric unlock.</li>
+      <li><strong>Internet &amp; Network State:</strong> Used by Google AdMob to load ads and when you explicitly open external links (such as this policy).</li>
+      <li><strong>User-Initiated Exports &amp; Sharing:</strong> Files leave your device only when you explicitly save or share them using Android's share sheet or document picker.</li>
+    </ul>
+
+    <h2>7. Data Retention, Deletion &amp; Control</h2>
+    <ul>
+      <li>Delete individual exported files, photos, or backups anytime inside <em>Tools &rarr; Storage &amp; Saved Files</em>. Deleting an exported file frees phone storage without altering active invoice balances or remaining loyal-client installment totals.</li>
+      <li>Export or restore full local JSON backups at any time.</li>
+      <li>Erase all local app data immediately via the in-app Factory Reset option or by clearing app storage / uninstalling QuoteVault in Android Settings.</li>
+    </ul>
+
+    <h2>8. Legal, Tax &amp; Template Disclaimer</h2>
+    <p>
+      QuoteVault provides customizable business templates (including estimates, quotes, bids, proposals, invoices,
+      payment-plan schedules, warranty notes, lien-waiver drafts, mileage logs, and W-9 / 1099-NEC tracking logs)
+      solely for organizational convenience. They do not constitute legal, tax, or accounting advice. Please confirm
+      applicable state and federal rules with a qualified attorney or accountant.
+    </p>
+
+    <h2>9. Children's Privacy</h2>
+    <p>
+      QuoteVault is designed for adult contractors, freelancers, and business operators and is not directed to
+      children under 13 years of age. We do not knowingly collect personal information from children.
+    </p>
+
+    <h2>10. Changes to This Privacy Policy</h2>
+    <p>
+      We may update this Privacy Policy as QuoteVault evolves or legal requirements change. Updates will be posted
+      on this page with a revised "Last Updated" date and reflected in the in-app privacy section.
+    </p>
+
+    <h2>11. Contact Us</h2>
+    <p>
+      For any questions or requests regarding this Privacy Policy or QuoteVault, please contact:<br />
+      <strong>Elmokhtar Ait Bennacer</strong><br />
+      Email: <a href="mailto:elmokhtaraitbennacer@gmail.com">elmokhtaraitbennacer@gmail.com</a>
+    </p>
+
+    <footer>
+      &copy; 2026 QuoteVault. All rights reserved.
+    </footer>
+  </main>
+</body>
+</html>
