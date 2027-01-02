@@ -1,219 +1,511 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policy — QuoteVault</title>
-  <style>
-    :root {
-      --bg: #f3f6fb;
-      --card: #ffffff;
-      --text: #0f172a;
-      --muted: #475569;
-      --accent: #1d5ce5;
-      --ok-bg: #ecfdf5;
-      --ok-border: #10b981;
-      --ok-text: #065f46;
-      --border: #e2e8f0;
-    }
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #0b101a;
-        --card: #141c2b;
-        --text: #f1f5f9;
-        --muted: #94a3b8;
-        --accent: #60a5fa;
-        --ok-bg: #0f2922;
-        --ok-border: #10b981;
-        --ok-text: #6ee7b7;
-        --border: #233046;
-      }
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      padding: 28px 16px 56px;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.65;
-    }
-    .container {
-      max-width: 860px;
-      margin: 0 auto;
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 22px;
-      padding: 32px 28px;
-      box-shadow: 0 12px 32px rgba(15, 23, 42, 0.06);
-    }
-    h1 {
-      margin: 0 0 6px;
-      font-size: 1.9rem;
-      line-height: 1.25;
-    }
-    .meta {
-      color: var(--muted);
-      font-size: 0.95rem;
-      margin-bottom: 20px;
-    }
-    .badge {
-      background: var(--ok-bg);
-      border: 1px solid var(--ok-border);
-      color: var(--ok-text);
-      border-radius: 14px;
-      padding: 14px 16px;
-      font-weight: 600;
-      margin-bottom: 24px;
-    }
-    h2 {
-      margin-top: 28px;
-      margin-bottom: 10px;
-      font-size: 1.2rem;
-      color: var(--accent);
-      border-bottom: 1px solid var(--border);
-      padding-bottom: 6px;
-    }
-    ul {
-      padding-left: 20px;
-      margin: 8px 0 14px;
-    }
-    li { margin-bottom: 6px; }
-    a { color: var(--accent); }
-    code {
-      background: rgba(148, 163, 184, 0.16);
-      padding: 2px 6px;
-      border-radius: 6px;
-      font-size: 0.9em;
-    }
-    footer {
-      margin-top: 32px;
-      padding-top: 16px;
-      border-top: 1px solid var(--border);
-      color: var(--muted);
-      font-size: 0.92rem;
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>QuoteVault Privacy Policy - AIT BENNACER Studio</title>
+<style>
+:root{color-scheme:light dark;--bg:#f5f7fb;--card:#fff;--soft:#eef2f7;--text:#1e293b;--muted:#64748b;--line:#e2e8f0;--link:#047857;--accent:#10b981}
+@media(prefers-color-scheme:dark){:root{--bg:#050811;--card:#0e1525;--soft:#152036;--text:#e8eef7;--muted:#9aa8bd;--line:#ffffff1a;--link:#34d399;--accent:#34d399}}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,'Noto Sans Arabic',sans-serif;background:var(--bg);color:var(--text);line-height:1.78}
+.wrap{max-width:900px;margin:auto;padding:0 20px 56px}
+header{padding:44px 0 24px;display:flex;flex-wrap:wrap;align-items:flex-start;justify-content:space-between;gap:16px}
+h1{font-size:clamp(26px,5vw,38px);line-height:1.25}
+header p,footer{color:var(--muted);font-size:14px}
+.controls{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.lang-wrap,.print-btn{display:inline-flex;align-items:center;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:7px 12px;color:var(--text);font-size:13.5px;font-weight:600}
+.print-btn{cursor:pointer}
+.lang-wrap label{color:var(--muted)}
+select#langSelect{background:transparent;color:var(--text);border:0;font-size:14px;font-weight:600;cursor:pointer;outline:none}
+select#langSelect option{background:var(--card);color:var(--text)}
+.box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 24px;margin-bottom:14px}
+.summary{border-inline-start:4px solid var(--accent)}
+h2{font-size:18px;margin-bottom:8px;scroll-margin-top:16px}
+p+p,ul,.table-wrap{margin-top:10px}
+ul{padding-inline-start:22px}
+li+li{margin-top:6px}
+.table-wrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse;min-width:520px;font-size:14px}
+th,td{text-align:start;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--soft);color:var(--text);font-weight:700}
+td{color:var(--muted)}
+a{color:var(--link);overflow-wrap:anywhere}
+footer{text-align:center;margin-top:28px}
+@media print{.controls{display:none}body{background:#fff;color:#000}.box{border-color:#ccc}}
+</style>
 </head>
 <body>
-  <main class="container">
-    <h1>Privacy Policy for QuoteVault</h1>
-    <p class="meta">
-      <strong>Effective Date:</strong> December 30, 2026 &nbsp;|&nbsp;
-      <strong>Last Updated:</strong> December 30, 2026 &nbsp;|&nbsp;
-      <strong>Developer Contact:</strong>
-      <a href="mailto:elmokhtaraitbennacer@gmail.com">elmokhtaraitbennacer@gmail.com</a>
-    </p>
+<div class="wrap">
+<header>
+<div>
+<h1 id="pageTitle">QuoteVault Privacy Policy</h1>
+<p id="pageDate"></p>
+</div>
+<div class="controls">
+<div class="lang-wrap">
+<label for="langSelect" id="langLabel">Language</label>
+<select id="langSelect" aria-label="Language">
+<option value="en">English</option>
+<option value="ar">العربية</option>
+<option value="de">Deutsch</option>
+<option value="es">Español</option>
+<option value="fr">Français</option>
+<option value="it">Italiano</option>
+<option value="ja">日本語</option>
+<option value="ko">한국어</option>
+<option value="nl">Nederlands</option>
+<option value="pt">Português</option>
+</select>
+</div>
+<button type="button" class="print-btn" id="printBtn" onclick="window.print()">Print / PDF</button>
+</div>
+</header>
+<main id="content"></main>
+<footer id="pageFooter"></footer>
+</div>
+<script>
+const EMAIL = 'elmokhtaraitbennacer@gmail.com';
+const P_PRIV = 'https://google.com';
+const P_PART = 'https://google.com';
+const POLICIES = {};
+POLICIES.en = {
+  dir: 'ltr', langLabel: 'Language', printLabel: 'Print / PDF',
+  title: 'QuoteVault Privacy Policy',
+  date: 'Effective date: January 2, 2027 · AIT BENNACER Studio',
+  footer: '© 2027 AIT BENNACER Studio. All rights reserved.',
+  summary: 'QuoteVault is a local-first business document app by AIT BENNACER Studio. No account, Gmail sign-in, or cloud server operated by us is required. Estimates, invoices, receipts, change orders, clients, logos, captured signatures/stamps, Before/After photos, reminders, and lock settings stay strictly on your device. Google AdMob ads (banner and optional per-use rewarded ads) support ongoing development.',
+  tableTitle: 'Data Safety Overview',
+  tableHeaders: ['Data Category', 'Where Stored', 'Sent to Our Server?', 'Purpose'],
+  tableRows: [
+    ['Estimates, invoices, receipts & change orders', 'App-private local storage', 'No', 'Create, preview, print, and export documents offline'],
+    ['Company profile & Private Vault fields', 'Local storage with eye masking', 'No', 'Optional headers, footers, tax/license IDs, and payment details'],
+    ['Logo, Before/After photos & PNG signature/stamp', 'App-private filesDir', 'No', 'Offline rendering on media-compatible templates and exports'],
+    ['PIN hash & auto-lock settings', 'Local encrypted hash + Android OS', 'No', 'Protect access without storing plaintext PIN or biometrics'],
+    ['Ad & diagnostic signals (Google AdMob)', 'Google servers (Google policy)', 'No (handled by Google)', 'Banner/rewarded ad delivery, measurement, and fraud prevention']
+  ],
+  sections: [
+    ['1. Business and document data stored locally', 'All records entered in QuoteVault stay exclusively in app-private storage on your Android device:', [
+      'Company Identity: business name, owner or contractor name, phone, email, address, website/social link, and logo.',
+      'Private Vault (masked behind the eye toggle and app lock): Tax / Business ID (VAT, EIN, GST), Business / Trade license number, Bank / IBAN / Account details, optional payment handles (Zelle, Venmo, Cash App, or payment link / other method), and private notes.',
+      'Commercial documents: estimates, invoices, receipts, change orders, line items, quantities, unit prices, taxes, recorded payments, tips/gratuities (tracked separately from balance due), contractor exclusions, terms and conditions, clients, and job-site details.',
+      'Local backup files manually exported or restored by you.'
+    ]],
+    ['2. Photos, camera, Before/After images, and saved signature or stamp', 'QuoteVault complies with the Google Play Photo and Video Permissions policy:', [
+      'Uses the official Android Photo Picker (PickVisualMedia / PickMultipleVisualMedia) without requesting READ_MEDIA_IMAGES, READ_MEDIA_VIDEO, or READ_MEDIA_VISUAL_USER_SELECTED.',
+      'Copies only the image(s) you select into app-private storage for offline use.',
+      'Removes only the light paper background of captured signatures or rubber stamps on-device while preserving original ink strokes and colors as transparent PNG files inside filesDir/signatures/.'
+    ]],
+    ['3. QR codes and offline document verification', 'Generated ISO/IEC 18004 QR codes embed your payment link or instructions alongside a compact offline verification tag calculated locally from document fields. Scanning a printed invoice or picking a screenshot checks authenticity offline without contacting any server.'],
+    ['4. Exports, due-date reminders, and WhatsApp / SMS sharing', '', [
+      'PDF, PNG, Word/DOCX, CSV, and plain-text exports are generated locally in your active app language and shared only where you choose.',
+      'Due-date reminders run locally via Android WorkManager and use POST_NOTIFICATIONS on Android 13+ only when permitted.',
+      'QuoteVault never sends WhatsApp or SMS messages silently in the background; tapping send opens a pre-filled draft for manual review and sending.'
+    ]],
+    ['5. App lock, PIN security, fingerprint unlock, and screen protection', '', [
+      'Your PIN is stored locally as a cryptographic hash, never in plaintext.',
+      'Fingerprint and device-credential unlock are handled directly by Android without exposing biometric data to QuoteVault.',
+      'Configurable auto-lock timeout and FLAG_SECURE help shield sensitive invoices and phone numbers in screenshots and recent apps.'
+    ]],
+    ['6. Advertising (Google AdMob)', 'QuoteVault uses Google AdMob for banner ads and optional per-use rewarded ads. Google and its partners may process technical and advertising signals (such as Android Advertising ID, approximate IP location, device details, diagnostics, and ad interactions) under Google policies. Consent choices appear where required by law.', 'links'],
+    ['7. Data retention, backup, and complete deletion', 'Delete single records anytime, export a local backup, wipe all local data, scheduled reminders, saved signatures, and lock keys via the in-app factory reset (in Settings & Profile or the Forgot PIN link on the lock screen), or uninstall the app.'],
+    ['8. Children privacy', 'QuoteVault is built for contractors, freelancers, and business workflows and is not directed to children under 13 (or the minimum legal age in your country).'],
+    ['9. Your rights and policy updates', 'Depending on your region, you may have rights to access, correct, export, restrict, or delete personal data and manage ad consent. Updates appear on this page with a new effective date.'],
+    ['10. Contact us', 'AIT BENNACER Studio: ', 'email']
+  ],
+  link1: 'Google Privacy Policy',
+  link2: 'How Google uses data from partner apps'
+};
+POLICIES.ar = {
+  dir: 'rtl', langLabel: 'اللغة', printLabel: 'طباعة / PDF',
+  title: 'سياسة خصوصية QuoteVault',
+  date: 'تاريخ السريان: 2 يناير 2027 · AIT BENNACER Studio',
+  footer: '© 2027 AIT BENNACER Studio. جميع الحقوق محفوظة.',
+  summary: 'تطبيق QuoteVault مخصّص لإدارة مستندات العمل محلياً من تطوير AIT BENNACER Studio دون الحاجة إلى حساب أو تسجيل دخول بـ Gmail أو خادم سحابي خاص بنا. تبقى عروض الأسعار والفواتير والإيصالات وأوامر التغيير وبيانات العملاء والشعار والتوقيع والخاتم وصور قبل/بعد والتذكيرات وإعدادات القفل داخل جهازك فقط، بينما تدعم إعلانات Google AdMob (البانر والإعلانات بمكافأة الاختيارية لكل استخدام) تطوير التطبيق وصيانته.',
+  tableTitle: 'ملخص أمان البيانات',
+  tableHeaders: ['فئة البيانات', 'مكان التخزين', 'هل تُرفع لخادمنا؟', 'الغرض'],
+  tableRows: [
+    ['عروض الأسعار والفواتير والإيصالات وأوامر التغيير', 'تخزين محلي خاص بالتطبيق', 'لا', 'إنشاء المستندات ومعاينتها وطباعتها وتصديرها دون إنترنت'],
+    ['ملف الشركة وحقول الخزنة الخاصة', 'تخزين محلي مع إخفاء بأيقونة العين', 'لا', 'ترويسة وتذييل اختياري ومعرّفات ضريبية وبيانات دفع'],
+    ['الشعار وصور قبل/بعد والتوقيع/الخاتم (PNG)', 'مجلد التطبيق الخاص (filesDir)', 'لا', 'العرض أوفلاين في القوالب والصيغ الداعمة للوسائط'],
+    ['تجزئة رمز PIN وإعدادات القفل التلقائي', 'تجزئة محلية مشفّرة + نظام أندرويد', 'لا', 'حماية الدخول دون حفظ الرمز الأصلي أو البصمة'],
+    ['بيانات الإعلانات والتشخيص (Google AdMob)', 'خوادم Google وفق سياساتها', 'لا (تُعالج عبر Google)', 'عرض البانر والإعلانات بمكافأة وقياسها ومنع الاحتيال']
+  ],
+  sections: [
+    ['1. بيانات العمل والمستندات المحفوظة محلياً', 'تُخزّن جميع البيانات التي تدخلها داخل QuoteVault حصرياً في مساحة التخزين الخاصة بالتطبيق على هاتفك:', [
+      'هوية الشركة: اسم النشاط التجاري، اسم المالك أو المقاول، رقم الهاتف، البريد الإلكتروني، العنوان، رابط الموقع أو الصفحة الاجتماعية، وشعار الشركة.',
+      'الخزنة الخاصة (المخفية افتراضياً خلف أيقونة العين وقفل التطبيق): المعرّف الضريبي أو التجاري (VAT / EIN / GST)، رقم الترخيص المهني، بيانات البنك وIBAN والحساب، وسائل الدفع الاختيارية (Zelle أو Venmo أو Cash App أو رابط دفع آخر)، والملاحظات الخاصة.',
+      'المستندات التجارية: عروض الأسعار، الفواتير، الإيصالات، أوامر التغيير، البنود، الكميات، الأسعار، الضرائب، الدفعات المسجّلة، الإكراميات (مفصولة عن الرصيد المستحق)، استثناءات المقاولين، الشروط والأحكام، ملفات العملاء، ومواقع العمل.',
+      'ملفات النسخ الاحتياطي المحلية التي تصدّرها أو تستعيدها يدوياً.'
+    ]],
+    ['2. الصور والكاميرا وصور قبل/بعد والتوقيع والخاتم المحفوظ', 'يلتزم QuoteVault بسياسة أذونات الصور والفيديو في Google Play:', [
+      'يستخدم التطبيق منتقي الصور الرسمي لنظام أندرويد (PickVisualMedia / PickMultipleVisualMedia) ولا يطلب أذونات READ_MEDIA_IMAGES أو READ_MEDIA_VIDEO أو READ_MEDIA_VISUAL_USER_SELECTED.',
+      'تُنسخ الصور التي تختارها فقط إلى مساحة التطبيق الخاصة لتبقى متاحة دون إنترنت.',
+      'تتم إزالة خلفية الورق البيضاء فقط للتوقيع أو الخاتم المصوَّر محلياً مع الحفاظ على الخطوط والألوان الأصلية بصيغة PNG شفافة داخل filesDir/signatures/.'
+    ]],
+    ['3. رمز QR والتحقق من الوثائق دون إنترنت', 'يولّد التطبيق رمز QR قياسياً (ISO/IEC 18004) يتضمن رابط أو تفاصيل الدفع التي أدخلتها مع بصمة تحقق محلية مختصرة محسوبة من حقول المستند، ما يتيح تصوير الفاتورة أو اختيار لقطة شاشة للتحقق منها أوفلاين دون الاتصال بأي خادم.'],
+    ['4. تصدير الملفات وتذكيرات الدفع ومشاركة واتساب والرسائل', '', [
+      'تُنشأ ملفات التصدير (PDF وPNG وWord/DOCX وCSV والنص العادي) محلياً بلغة التطبيق المختارة ولا تُشارك إلا مع الجهة أو التطبيق الذي تختاره.',
+      'تُجدول تذكيرات مواعيد الدفع محلياً عبر WorkManager وتستخدم إذن POST_NOTIFICATIONS على أندرويد 13 فما فوق عند موافقتك فقط.',
+      'لا يرسل QuoteVault أي رسالة واتساب أو رسالة نصية تلقائياً في الخلفية؛ عند لمس زر الإرسال يفتح مسودة جاهزة لتراجعها وترسلها بنفسك.'
+    ]],
+    ['5. قفل التطبيق برمز PIN والبصمة وحماية الشاشة', '', [
+      'يُحفظ رمز PIN محلياً بصيغة مجزّأة مشفّرة ولا يُخزّن كنص واضح أبداً.',
+      'يتولى نظام أندرويد التحقق بالبصمة أو قفل الجهاز مباشرة دون أن يصل التطبيق إلى بيانات بصمتك الحيوية.',
+      'يساعد مؤقت القفل التلقائي وحماية الشاشة (FLAG_SECURE) على إخفاء الفواتير وأرقام العملاء في لقطات الشاشة والتطبيقات الأخيرة.'
+    ]],
+    ['6. الإعلانات (Google AdMob)', 'يعرض QuoteVault إعلانات بانر وإعلانات بمكافأة اختيارية لكل استخدام عبر Google AdMob. قد تعالج Google وشركاؤها بيانات تقنية وإعلانية مثل معرّف الإعلان والموقع التقريبي من عنوان IP ومعلومات الجهاز والتشخيص وتفاعلات الإعلانات وفق سياسات Google، مع عرض خيارات الموافقة حيثما يقتضي القانون.', 'links'],
+    ['7. الاحتفاظ بالبيانات والنسخ الاحتياطي والحذف الكامل', 'احذف أي سجل منفرداً، أو صدّر نسخة احتياطية محلية، أو امسح جميع البيانات المحلية والتذكيرات المجدولة والتوقيعات ومفاتيح القفل فوراً عبر إعادة ضبط التطبيق للمصنع (من الإعدادات والملف أو رابط نسيت رمز PIN بشاشة القفل)، أو ألغِ تثبيت التطبيق.'],
+    ['8. خصوصية الأطفال', 'تطبيق QuoteVault موجّه للمقاولين وأصحاب الأعمال والعمل الحر وليس موجّهاً للأطفال دون سن 13 عاماً (أو الحد الأدنى القانوني في بلدك).'],
+    ['9. حقوقك وتحديثات السياسة', 'بحسب بلد إقامتك، قد تكون لك حقوق الوصول إلى البيانات أو تصحيحها أو تصديرها أو تقييدها أو حذفها وإدارة موافقة الإعلانات. تُنشر التحديثات على هذه الصفحة بتاريخ سريان جديد.'],
+    ['10. تواصل معنا', 'AIT BENNACER Studio: ', 'email']
+  ],
+  link1: 'سياسة خصوصية Google',
+  link2: 'كيف تستخدم Google البيانات من التطبيقات الشريكة'
+};
+POLICIES.de = {
+  dir: 'ltr', langLabel: 'Sprache', printLabel: 'Drucken / PDF',
+  title: 'QuoteVault Datenschutzerklärung',
+  date: 'Gültig ab: 2. Januar 2027 · AIT BENNACER Studio',
+  footer: '© 2027 AIT BENNACER Studio. Alle Rechte vorbehalten.',
+  summary: 'QuoteVault ist eine lokal arbeitende Geschäfts-App von AIT BENNACER Studio ohne Konto oder eigenen Cloud-Server. Angebote, Rechnungen, Kunden, Logos, Unterschriften, Stempel, Fotos und Sperreinstellungen bleiben auf Ihrem Gerät. Google AdMob unterstützt die Weiterentwicklung.',
+  tableTitle: 'Übersicht zur Datensicherheit',
+  tableHeaders: ['Datenart', 'Speicherort', 'An unseren Server?', 'Zweck'],
+  tableRows: [
+    ['Angebote, Rechnungen & Quittungen', 'Privater App-Speicher', 'Nein', 'Offline erstellen, drucken und exportieren'],
+    ['Firmenprofil & Privater Tresor', 'Lokal mit Ausblendung', 'Nein', 'Optionale Kopf- und Fußzeilen'],
+    ['Logos, Fotos & PNG-Signaturen', 'filesDir (privat)', 'Nein', 'Offline-Darstellung auf Vorlagen'],
+    ['PIN-Hash & Sperrzeit', 'Lokaler Hash + Android', 'Nein', 'Zugriffsschutz ohne Klartext-PIN'],
+    ['Werbedaten (Google AdMob)', 'Google-Server', 'Nein (Google)', 'Banner-/Prämienanzeigen und Messung']
+  ],
+  sections: [
+    ['1. Lokal gespeicherte Daten', 'Alle geschäftlichen Angaben bleiben ausschließlich im privaten Speicher Ihres Android-Geräts:', [
+      'Firmenprofil: Name, Inhaber, Telefon, E-Mail, Adresse, Website und Logo.',
+      'Privater Tresor: Steuer-ID (VAT, EIN, GST), Lizenznummer, Bank/IBAN/Konto, Zahlungslinks und private Notizen.',
+      'Dokumente: Angebote, Rechnungen, Quittungen, Nachträge, Positionen, Steuern, Zahlungen, Trinkgeld, Ausschlüsse, Bedingungen und Kunden.',
+      'Manuell exportierte oder wiederhergestellte lokale Sicherungen.'
+    ]],
+    ['2. Fotos, Kamera, Unterschrift und Stempel', 'QuoteVault nutzt den offiziellen Android Photo Picker (PickVisualMedia / PickMultipleVisualMedia) ohne READ_MEDIA_IMAGES oder READ_MEDIA_VIDEO. Fotografierte Unterschriften und Stempel werden lokal als transparentes PNG in filesDir/signatures/ gespeichert.'],
+    ['3. QR-Codes und Offline-Prüfung', 'ISO/IEC-18004-QR-Codes enthalten Ihre Zahlungsangaben und ein lokales Prüfkennzeichen zur Offline-Prüfung ohne Server.'],
+    ['4. Exporte, Erinnerungen und WhatsApp / SMS', 'PDF, PNG, Word/DOCX, CSV und Text werden lokal erstellt. Erinnerungen laufen über WorkManager (POST_NOTIFICATIONS ab Android 13). WhatsApp/SMS öffnet nur einen Entwurf zur manuellen Sendung.'],
+    ['5. PIN-Sperre, Fingerabdruck und Bildschirmschutz', 'Die PIN wird lokal als Hash gespeichert. Biometrie läuft über Android. Automatische Sperre und FLAG_SECURE schützen vor Screenshots.'],
+    ['6. Werbung (Google AdMob)', 'Google AdMob kann gemäß Google-Richtlinien Werbe-ID, ungefähre IP-Region, Gerätedaten und Anzeigeninteraktionen verarbeiten.', 'links'],
+    ['7. Löschung und Sicherung', 'Löschen Sie einzelne Einträge, exportieren Sie ein Backup, nutzen Sie das Zurücksetzen in der App oder deinstallieren Sie die App.'],
+    ['8. Kinder', 'QuoteVault richtet sich an Betriebe und nicht an Kinder unter 13 Jahren.'],
+    ['9. Rechte und Änderungen', 'Je nach Region gelten Rechte auf Auskunft, Berichtigung, Export und Löschung.'],
+    ['10. Kontakt', 'AIT BENNACER Studio: ', 'email']
+  ],
+  link1: 'Google-Datenschutzerklärung',
+  link2: 'Wie Google Daten aus Partner-Apps nutzt'
+};
+POLICIES.es = {
+  dir: 'ltr', langLabel: 'Idioma', printLabel: 'Imprimir / PDF',
+  title: 'Política de privacidad de QuoteVault',
+  date: 'Fecha de entrada en vigor: 2 de enero de 2027 · AIT BENNACER Studio',
+  footer: '© 2027 AIT BENNACER Studio. Todos los derechos reservados.',
+  summary: 'QuoteVault funciona de forma local sin cuenta ni servidores en la nube de AIT BENNACER Studio. Presupuestos, facturas, clientes, logotipos, firmas, sellos, fotos y bloqueo permanecen en tu dispositivo. Google AdMob apoya el desarrollo.',
+  tableTitle: 'Resumen de seguridad de datos',
+  tableHeaders: ['Categoría', 'Dónde se guarda', '¿A nuestro servidor?', 'Finalidad'],
+  tableRows: [
+    ['Presupuestos, facturas y recibos', 'Almacenamiento privado', 'No', 'Crear, imprimir y exportar offline'],
+    ['Perfil y bóveda privada', 'Local con ocultación', 'No', 'Cabeceras y pies opcionales'],
+    ['Logotipos, fotos y firmas PNG', 'filesDir (privado)', 'No', 'Renderizado offline en plantillas'],
+    ['Hash del PIN y bloqueo', 'Hash local + Android', 'No', 'Protección sin PIN en texto plano'],
+    ['Publicidad (Google AdMob)', 'Servidores de Google', 'No (Google)', 'Banners, recompensados y medición']
+  ],
+  sections: [
+    ['1. Datos guardados localmente', 'Todos los registros permanecen solo en el almacenamiento privado de Android:', [
+      'Identidad: nombre comercial, titular, teléfono, correo, dirección, web y logotipo.',
+      'Bóveda privada: ID fiscal (VAT, EIN, GST), licencia, banco/IBAN/cuenta, enlaces de pago y notas privadas.',
+      'Documentos: presupuestos, facturas, recibos, cambios, partidas, impuestos, pagos, propinas, exclusiones, condiciones y clientes.',
+      'Copias de seguridad locales exportadas o restauradas manualmente.'
+    ]],
+    ['2. Fotos, cámara, firma y sello', 'Usa Android Photo Picker (PickVisualMedia / PickMultipleVisualMedia) sin READ_MEDIA_IMAGES ni READ_MEDIA_VIDEO. Firmas y sellos se limpian localmente en PNG transparente dentro de filesDir/signatures/.'],
+    ['3. Códigos QR y verificación offline', 'Los códigos QR ISO/IEC 18004 incluyen tus datos de pago y una etiqueta local verificable sin servidor.'],
+    ['4. Exportaciones, recordatorios y WhatsApp / SMS', 'PDF, PNG, Word/DOCX, CSV y texto se crean localmente. Los recordatorios usan WorkManager (POST_NOTIFICATIONS en Android 13+). WhatsApp/SMS solo abre un borrador manual.'],
+    ['5. PIN, huella y privacidad de pantalla', 'El PIN se guarda como hash local. La biometría la gestiona Android. Bloqueo automático y FLAG_SECURE protegen la pantalla.'],
+    ['6. Publicidad (Google AdMob)', 'Google AdMob puede procesar ID de publicidad, IP aproximada, dispositivo e interacciones según las políticas de Google.', 'links'],
+    ['7. Eliminación y copias', 'Borra registros individuales, exporta copia local, restablece la app o desinstálala.'],
+    ['8. Menores', 'QuoteVault es para uso profesional y no para menores de 13 años.'],
+    ['9. Derechos y cambios', 'Según tu región puedes ejercer derechos de acceso, rectificación, exportación y borrado.'],
+    ['10. Contacto', 'AIT BENNACER Studio: ', 'email']
+  ],
+  link1: 'Política de privacidad de Google',
+  link2: 'Cómo usa Google los datos de apps asociadas'
+};
+POLICIES.fr = {
+  dir: 'ltr', langLabel: 'Langue', printLabel: 'Imprimer / PDF',
+  title: 'Politique de confidentialité de QuoteVault',
+  date: 'Date d\'effet : 2 janvier 2027 · AIT BENNACER Studio',
+  footer: '© 2027 AIT BENNACER Studio. Tous droits réservés.',
+  summary: 'QuoteVault fonctionne en local sans compte ni serveur cloud exploité par AIT BENNACER Studio. Devis, factures, clients, logos, signatures, tampons, photos et verrouillage restent sur votre appareil. Google AdMob soutient le développement.',
+  tableTitle: 'Aperçu de la sécurité des données',
+  tableHeaders: ['Catégorie', 'Stockage', 'Vers notre serveur ?', 'Finalité'],
+  tableRows: [
+    ['Devis, factures et reçus', 'Stockage local privé', 'Non', 'Créer, imprimer et exporter hors ligne'],
+    ['Profil et coffre privé', 'Local avec masquage', 'Non', 'En-têtes et pieds facultatifs'],
+    ['Logos, photos et signatures PNG', 'filesDir (privé)', 'Non', 'Rendu hors ligne sur les modèles'],
+    ['Hachage PIN et verrouillage', 'Hachage local + Android', 'Non', 'Protection sans PIN en clair'],
+    ['Publicité (Google AdMob)', 'Serveurs Google', 'Non (Google)', 'Bannières, récompensées et mesure']
+  ],
+  sections: [
+    ['1. Données stockées localement', 'Toutes vos données restent uniquement dans le stockage privé Android :', [
+      'Identité : nom commercial, responsable, téléphone, e-mail, adresse, site web et logo.',
+      'Coffre privé : ID fiscal (VAT, EIN, GST), licence, banque/IBAN/compte, liens de paiement et notes privées.',
+      'Documents : devis, factures, reçus, avenants, lignes, taxes, paiements, pourboires, exclusions, conditions et clients.',
+      'Sauvegardes locales exportées ou restaurées manuellement.'
+    ]],
+    ['2. Photos, caméra, signature et tampon', 'Utilise Android Photo Picker (PickVisualMedia / PickMultipleVisualMedia) sans READ_MEDIA_IMAGES ni READ_MEDIA_VIDEO. Signatures et tampons sont nettoyés localement en PNG transparent dans filesDir/signatures/.'],
+    ['3. Codes QR et vérification hors ligne', 'Les codes QR ISO/IEC 18004 intègrent vos informations de paiement et une balise locale vérifiable sans serveur.'],
+    ['4. Exports, rappels et WhatsApp / SMS', 'PDF, PNG, Word/DOCX, CSV et texte sont créés localement. Les rappels utilisent WorkManager (POST_NOTIFICATIONS sur Android 13+). WhatsApp/SMS ouvre uniquement un brouillon manuel.'],
+    ['5. PIN, empreinte et confidentialité d\'écran', 'Le PIN est stocké en hachage local. La biométrie est gérée par Android. Verrouillage auto et FLAG_SECURE protègent l\'écran.'],
+    ['6. Publicité (Google AdMob)', 'Google AdMob peut traiter ID publicitaire, IP approximative, appareil et interactions selon les règles de Google.', 'links'],
+    ['7. Suppression et sauvegarde', 'Supprimez un élément, exportez une sauvegarde, réinitialisez l\'app ou désinstallez-la.'],
+    ['8. Mineurs', 'QuoteVault s\'adresse aux professionnels et non aux enfants de moins de 13 ans.'],
+    ['9. Droits et mises à jour', 'Selon votre région, vous disposez de droits d\'accès, de rectification, d\'export et de suppression.'],
+    ['10. Contact', 'AIT BENNACER Studio : ', 'email']
+  ],
+  link1: 'Règles de confidentialité Google',
+  link2: 'Comment Google utilise les données des apps partenaires'
+};
+POLICIES.it = {
+  dir: 'ltr', langLabel: 'Lingua', printLabel: 'Stampa / PDF',
+  title: 'Informativa sulla privacy di QuoteVault',
+  date: 'Data di entrata in vigore: 2 gennaio 2027 · AIT BENNACER Studio',
+  footer: '© 2027 AIT BENNACER Studio. Tutti i diritti riservati.',
+  summary: 'QuoteVault funziona localmente senza account né server cloud gestiti da AIT BENNACER Studio. Preventivi, fatture, clienti, loghi, firme, timbri, foto e blocco restano sul dispositivo. Google AdMob supporta lo sviluppo.',
+  tableTitle: 'Riepilogo sicurezza dei dati',
+  tableHeaders: ['Categoria', 'Archiviazione', 'Al nostro server?', 'Finalità'],
+  tableRows: [
+    ['Preventivi, fatture e ricevute', 'Memoria locale privata', 'No', 'Creare, stampare ed esportare offline'],
+    ['Profilo e cassaforte privata', 'Locale con oscuramento', 'No', 'Intestazioni e piè opzionali'],
+    ['Loghi, foto e firme PNG', 'filesDir (privata)', 'No', 'Rendering offline sui modelli'],
+    ['Hash PIN e blocco', 'Hash locale + Android', 'No', 'Protezione senza PIN in chiaro'],
+    ['Pubblicità (Google AdMob)', 'Server Google', 'No (Google)', 'Banner, premiati e misurazione']
+  ],
+  sections: [
+    ['1. Dati salvati localmente', 'Tutti i dati restano solo nella memoria privata Android:', [
+      'Profilo: nome attività, titolare, telefono, email, indirizzo, sito e logo.',
+      'Cassaforte privata: ID fiscale (VAT, EIN, GST), licenza, banca/IBAN/conto, link di pagamento e note private.',
+      'Documenti: preventivi, fatture, ricevute, varianti, voci, imposte, pagamenti, mance, esclusioni, condizioni e clienti.',
+      'Backup locali esportati o ripristinati manualmente.'
+    ]],
+    ['2. Foto, fotocamera, firma e timbro', 'Usa Android Photo Picker (PickVisualMedia / PickMultipleVisualMedia) senza READ_MEDIA_IMAGES o READ_MEDIA_VIDEO. Firme e timbri vengono puliti localmente in PNG trasparente dentro filesDir/signatures/.'],
+    ['3. Codici QR e verifica offline', 'I codici QR ISO/IEC 18004 includono i dettagli di pagamento e un tag locale verificabile senza server.'],
+    ['4. Esportazioni, promemoria e WhatsApp / SMS', 'PDF, PNG, Word/DOCX, CSV e testo sono creati localmente. I promemoria usano WorkManager (POST_NOTIFICATIONS su Android 13+). WhatsApp/SMS apre solo una bozza manuale.'],
+    ['5. PIN, impronta e schermo', 'Il PIN è salvato come hash locale. La biometria è gestita da Android. Blocco automatico e FLAG_SECURE proteggono lo schermo.'],
+    ['6. Pubblicità (Google AdMob)', 'Google AdMob può trattare ID pubblicitario, IP approssimativo, dispositivo e interazioni secondo le norme Google.', 'links'],
+    ['7. Eliminazione e backup', 'Elimina singoli elementi, esporta un backup, ripristina l\'app o disinstallala.'],
+    ['8. Minori', 'QuoteVault è destinato ai professionisti e non ai minori di 13 anni.'],
+    ['9. Diritti e aggiornamenti', 'In base alla tua area puoi esercitare diritti di accesso, rettifica, esportazione e cancellazione.'],
+    ['10. Contatti', 'AIT BENNACER Studio: ', 'email']
+  ],
+  link1: 'Norme sulla privacy di Google',
+  link2: 'Come Google utilizza i dati dalle app partner'
+};
+POLICIES.ja = {
+  dir: 'ltr', langLabel: '言語', printLabel: '印刷 / PDF',
+  title: 'QuoteVault プライバシーポリシー',
+  date: '発効日: 2027年1月2日 · AIT BENNACER Studio',
+  footer: '© 2027 AIT BENNACER Studio. All rights reserved.',
+  summary: 'QuoteVault はアカウントや独自サーバー不要のローカル完結型アプリです。見積書、請求書、顧客、ロゴ、署名、印鑑、写真、ロック設定は端末内にのみ保存されます。Google AdMob 広告で開発を支援します。',
+  tableTitle: 'データ安全性概要',
+  tableHeaders: ['区分', '保存場所', '当社送信', '目的'],
+  tableRows: [
+    ['見積書・請求書・領収書', 'アプリ専用領域', 'なし', 'オフライン作成・印刷・出力'],
+    ['事業者情報・保管庫', 'ローカル（非表示対応）', 'なし', '帳票ヘッダー/フッター'],
+    ['ロゴ・写真・PNG署名', 'filesDir（専用）', 'なし', '対応テンプレート描画'],
+    ['PINハッシュ・ロック', 'ローカル + Android', 'なし', '平文PINを保存しない保護'],
+    ['広告（Google AdMob）', 'Googleサーバー', 'なし（Google）', 'バナー/リワード広告配信']
+  ],
+  sections: [
+    ['1. ローカル保存データ', 'すべての業務データは Android 端末内の専用領域にのみ保存されます:', [
+      '事業者情報: 屋号、代表者、電話、メール、住所、Web、ロゴ。',
+      '保管庫: 税務ID（VAT/EIN/GST）、許可番号、口座/IBAN、決済リンク、非公開メモ。',
+      '帳票: 見積書、請求書、領収書、変更指示書、明細、税率、入金、チップ、除外項目、規約、顧客。',
+      '手動のローカルバックアップ。'
+    ]],
+    ['2. 写真・カメラ・署名・印鑑', 'Android Photo Picker（PickVisualMedia / PickMultipleVisualMedia）を使用し READ_MEDIA_IMAGES / READ_MEDIA_VIDEO は要求しません。署名と印鑑は端末内で透過PNG化し filesDir/signatures/ に保存します。'],
+    ['3. QRコードとオフライン検証', 'ISO/IEC 18004 QR コードに決済情報とローカル検証タグを含めサーバーなしで検証します。'],
+    ['4. 出力・通知・WhatsApp / SMS', 'PDF、PNG、Word/DOCX、CSV、テキストを端末内で生成します。通知は WorkManager（Android 13+ は POST_NOTIFICATIONS）を使用します。WhatsApp/SMS は手動送信用下書きのみ開きます。'],
+    ['5. PIN・指紋・画面保護', 'PIN はハッシュ保存され、生体認証は Android が処理します。自動ロックと FLAG_SECURE に対応します。'],
+    ['6. 広告（Google AdMob）', 'Google AdMob は規約に基づき広告ID・IP地域・端末情報・操作履歴を処理する場合があります。', 'links'],
+    ['7. 削除とバックアップ', '個別削除、バックアップ、アプリ内初期化、アンインストールが可能です。'],
+    ['8. 子ども', '本アプリは事業者向けであり13歳未満を対象としません。'],
+    ['9. 権利と改定', '地域に応じて閲覧・訂正・出力・削除の権利を有します。'],
+    ['10. お問い合わせ', 'AIT BENNACER Studio: ', 'email']
+  ],
+  link1: 'Google プライバシーポリシー',
+  link2: 'パートナーアプリからのデータの利用について'
+};
+POLICIES.ko = {
+  dir: 'ltr', langLabel: '언어', printLabel: '인쇄 / PDF',
+  title: 'QuoteVault 개인정보 처리방침',
+  date: '시행일: 2027년 1월 2일 · AIT BENNACER Studio',
+  footer: '© 2027 AIT BENNACER Studio. All rights reserved.',
+  summary: 'QuoteVault는 계정이나 자체 서버 없이 기기에서만 동작하는 문서 앱입니다. 견적서, 청구서, 고객, 로고, 서명, 도장, 사진, 잠금 설정은 기기에만 저장되며 Google AdMob 광고로 개발을 지원합니다.',
+  tableTitle: '데이터 보안 요약',
+  tableHeaders: ['항목', '저장 위치', '당사 전송', '목적'],
+  tableRows: [
+    ['견적서·청구서·영수증', '앱 전용 저장소', '아니요', '오프라인 작성·인쇄·출력'],
+    ['업체 정보·보관함', '로컬(가림 지원)', '아니요', '선택 머리글/바닥글'],
+    ['로고·사진·PNG 서명', 'filesDir(전용)', '아니요', '지원 템플릿 오프라인 표시'],
+    ['PIN 해시·잠금', '로컬 + Android', '아니요', '평문 PIN 미저장 보호'],
+    ['광고(Google AdMob)', 'Google 서버', '아니요(Google)', '배너·보상형 광고 제공']
+  ],
+  sections: [
+    ['1. 로컬 저장 데이터', '모든 업무 데이터는 Android 앱 전용 저장소에만 보관됩니다:', [
+      '업체 정보: 상호, 대표자, 전화, 이메일, 주소, 웹사이트, 로고.',
+      '보관함: 세무 ID(VAT/EIN/GST), 면허 번호, 은행/IBAN/계좌, 결제 링크, 비공개 메모.',
+      '문서: 견적서, 청구서, 영수증, 변경 지시서, 항목, 세금, 입금, 팁, 제외 사항, 약관, 고객.',
+      '수동 로컬 백업 파일.'
+    ]],
+    ['2. 사진·카메라·서명·도장', 'Android Photo Picker(PickVisualMedia / PickMultipleVisualMedia)를 사용하며 READ_MEDIA_IMAGES, READ_MEDIA_VIDEO를 요청하지 않습니다. 서명·도장은 기기에서 투명 PNG로 정리해 filesDir/signatures/에 저장합니다.'],
+    ['3. QR 코드 및 오프라인 확인', 'ISO/IEC 18004 QR 코드에 결제 정보와 로컬 검증 태그를 담아 서버 없이 확인합니다.'],
+    ['4. 내보내기·알림·WhatsApp / SMS', 'PDF, PNG, Word/DOCX, CSV, 텍스트를 기기에서 생성합니다. 알림은 WorkManager(Android 13+ POST_NOTIFICATIONS)를 사용합니다. WhatsApp/SMS는 수동 발송 초안만 엽니다.'],
+    ['5. PIN·지문·화면 보호', 'PIN은 해시로 저장되며 생체 인증은 Android가 처리합니다. 자동 잠금과 FLAG_SECURE를 지원합니다.'],
+    ['6. 광고(Google AdMob)', 'Google AdMob은 정책에 따라 광고 ID, 대략적 IP 위치, 기기 정보, 상호작용을 처리할 수 있습니다.', 'links'],
+    ['7. 삭제 및 백업', '개별 삭제, 백업, 앱 내 초기화 또는 앱 제거가 가능합니다.'],
+    ['8. 아동', '본 앱은 사업자용이며 만 13세 미만을 대상으로 하지 않습니다.'],
+    ['9. 권리 및 개정', '지역에 따라 열람·정정·내보내기·삭제 권리를 행사할 수 있습니다.'],
+    ['10. 문의', 'AIT BENNACER Studio: ', 'email']
+  ],
+  link1: 'Google 개인정보처리방침',
+  link2: '파트너 앱의 데이터 사용 방식'
+};
+POLICIES.nl = {
+  dir: 'ltr', langLabel: 'Taal', printLabel: 'Afdrukken / PDF',
+  title: 'QuoteVault Privacybeleid',
+  date: 'Ingangsdatum: 2 januari 2027 · AIT BENNACER Studio',
+  footer: '© 2027 AIT BENNACER Studio. Alle rechten voorbehouden.',
+  summary: 'QuoteVault werkt lokaal zonder account of eigen cloudserver van AIT BENNACER Studio. Offertes, facturen, klanten, logo\'s, handtekeningen, stempels, foto\'s en vergrendeling blijven op uw apparaat. Google AdMob ondersteunt de ontwikkeling.',
+  tableTitle: 'Overzicht gegevensveiligheid',
+  tableHeaders: ['Categorie', 'Opslag', 'Naar onze server?', 'Doel'],
+  tableRows: [
+    ['Offertes, facturen en kwitanties', 'Lokale privéopslag', 'Nee', 'Offline maken, printen en exporteren'],
+    ['Profiel en privékluis', 'Lokaal met maskering', 'Nee', 'Optionele kop- en voetteksten'],
+    ['Logo\'s, foto\'s en PNG-signaturen', 'filesDir (privé)', 'Nee', 'Offline weergave op sjablonen'],
+    ['Pincode-hash en vergrendeling', 'Lokale hash + Android', 'Nee', 'Beveiliging zonder leesbare pincode'],
+    ['Advertenties (Google AdMob)', 'Google-servers', 'Nee (Google)', 'Banners, beloningen en meting']
+  ],
+  sections: [
+    ['1. Lokaal opgeslagen gegevens', 'Alle gegevens blijven uitsluitend in de privéopslag van Android:', [
+      'Profiel: bedrijfsnaam, eigenaar, telefoon, e-mail, adres, website en logo.',
+      'Privékluis: btw-nummer (VAT, EIN, GST), licentie, bank/IBAN/rekening, betaallinks en privénotities.',
+      'Documenten: offertes, facturen, kwitanties, meerwerk, regels, btw, betalingen, fooi, uitsluitingen, voorwaarden en klanten.',
+      'Handmatig geëxporteerde of herstelde lokale back-ups.'
+    ]],
+    ['2. Foto\'s, camera, handtekening en stempel', 'Gebruikt Android Photo Picker (PickVisualMedia / PickMultipleVisualMedia) zonder READ_MEDIA_IMAGES of READ_MEDIA_VIDEO. Handtekeningen en stempels worden lokaal als transparante PNG opgeslagen in filesDir/signatures/.'],
+    ['3. QR-codes en offline controle', 'ISO/IEC 18004 QR-codes bevatten uw betaalgegevens en een lokale verificatiecode voor controle zonder server.'],
+    ['4. Exports, herinneringen en WhatsApp / SMS', 'PDF, PNG, Word/DOCX, CSV en tekst worden lokaal gemaakt. Herinneringen gebruiken WorkManager (POST_NOTIFICATIONS op Android 13+). WhatsApp/SMS opent alleen een handmatig concept.'],
+    ['5. Pincode, vingerafdruk en schermbeveiliging', 'Uw pincode wordt als hash opgeslagen. Biometrie verloopt via Android. Automatische vergrendeling en FLAG_SECURE beschermen het scherm.'],
+    ['6. Advertenties (Google AdMob)', 'Google AdMob kan advertentie-ID, geschatte IP-locatie, apparaatgegevens en interacties verwerken volgens het Google-beleid.', 'links'],
+    ['7. Verwijdering en back-up', 'Verwijder losse items, maak een back-up, reset de app of verwijder de app.'],
+    ['8. Kinderen', 'QuoteVault is bedoeld voor zakelijk gebruik en niet voor kinderen onder 13 jaar.'],
+    ['9. Rechten en wijzigingen', 'Afhankelijk van uw regio heeft u recht op inzage, correctie, export en verwijdering.'],
+    ['10. Contact', 'AIT BENNACER Studio: ', 'email']
+  ],
+  link1: 'Privacybeleid van Google',
+  link2: 'Hoe Google gegevens van partner-apps gebruikt'
+};
+POLICIES.pt = {
+  dir: 'ltr', langLabel: 'Idioma', printLabel: 'Imprimir / PDF',
+  title: 'Política de Privacidade do QuoteVault',
+  date: 'Data de vigência: 2 de janeiro de 2027 · AIT BENNACER Studio',
+  footer: '© 2027 AIT BENNACER Studio. Todos os direitos reservados.',
+  summary: 'O QuoteVault funciona localmente sem conta nem servidor em nuvem da AIT BENNACER Studio. Orçamentos, faturas, clientes, logótipos, assinaturas, carimbos, fotos e bloqueio permanecem no dispositivo. O Google AdMob apoia o desenvolvimento.',
+  tableTitle: 'Resumo de segurança de dados',
+  tableHeaders: ['Categoria', 'Armazenamento', 'Para o nosso servidor?', 'Finalidade'],
+  tableRows: [
+    ['Orçamentos, faturas e recibos', 'Armazenamento privado', 'Não', 'Criar, imprimir e exportar offline'],
+    ['Perfil e cofre privado', 'Local com ocultação', 'Não', 'Cabeçalhos e rodapés opcionais'],
+    ['Logótipos, fotos e assinaturas PNG', 'filesDir (privado)', 'Não', 'Renderização offline em modelos'],
+    ['Hash do PIN e bloqueio', 'Hash local + Android', 'Não', 'Proteção sem PIN em texto simples'],
+    ['Publicidade (Google AdMob)', 'Servidores Google', 'Não (Google)', 'Banners, premiados e medição']
+  ],
+  sections: [
+    ['1. Dados guardados localmente', 'Todos os registos ficam apenas no armazenamento privado Android:', [
+      'Perfil: nome comercial, titular, telefone, e-mail, morada, site e logótipo.',
+      'Cofre privado: ID fiscal (VAT, EIN, GST), licença, banco/IBAN/conta, links de pagamento e notas privadas.',
+      'Documentos: orçamentos, faturas, recibos, alterações, itens, impostos, pagamentos, gorjetas, exclusões, termos e clientes.',
+      'Cópias de segurança locais exportadas ou restauradas manualmente.'
+    ]],
+    ['2. Fotos, câmara, assinatura e carimbo', 'Usa Android Photo Picker (PickVisualMedia / PickMultipleVisualMedia) sem READ_MEDIA_IMAGES nem READ_MEDIA_VIDEO. Assinaturas e carimbos são limpos localmente em PNG transparente dentro de filesDir/signatures/.'],
+    ['3. Códigos QR e verificação offline', 'Os códigos QR ISO/IEC 18004 incluem os dados de pagamento e uma etiqueta local verificável sem servidor.'],
+    ['4. Exportações, lembretes e WhatsApp / SMS', 'PDF, PNG, Word/DOCX, CSV e texto são criados localmente. Os lembretes usam WorkManager (POST_NOTIFICATIONS no Android 13+). WhatsApp/SMS abre apenas um rascunho manual.'],
+    ['5. PIN, impressão digital e ecrã', 'O PIN é guardado como hash local. A biometria é gerida pelo Android. Bloqueio automático e FLAG_SECURE protegem o ecrã.'],
+    ['6. Publicidade (Google AdMob)', 'O Google AdMob pode tratar ID de publicidade, IP aproximado, dispositivo e interações segundo as políticas Google.', 'links'],
+    ['7. Eliminação e cópias', 'Apague itens individuais, exporte cópia local, reponha a app ou desinstale-a.'],
+    ['8. Crianças', 'O QuoteVault destina-se a uso profissional e não a menores de 13 anos.'],
+    ['9. Direitos e atualizações', 'Consoante a sua região pode exercer direitos de acesso, retificação, exportação e eliminação.'],
+    ['10. Contacto', 'AIT BENNACER Studio: ', 'email']
+  ],
+  link1: 'Política de Privacidade da Google',
+  link2: 'Como a Google utiliza dados de apps parceiras'
+};
+function esc(v) {
+  return String(v).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+}
+function renderPolicy(code) {
+  const p = POLICIES[code] || POLICIES.en;
+  document.documentElement.lang = code;
+  document.documentElement.dir = p.dir;
+  document.title = p.title + ' - AIT BENNACER Studio';
+  document.getElementById('langLabel').textContent = p.langLabel;
+  document.getElementById('printBtn').textContent = p.printLabel;
+  document.getElementById('pageTitle').textContent = p.title;
+  document.getElementById('pageDate').textContent = p.date;
+  document.getElementById('pageFooter').textContent = p.footer;
+  document.getElementById('langSelect').value = code;
 
-    <div class="badge">
-      On-Device Privacy Guarantee: QuoteVault does not operate developer-owned servers or user accounts.
-      Your estimates, quotes, bids, invoices, client records, photos, W-9 files, private profile fields,
-      PIN hash, biometric settings, and security question answer remain strictly on your device.
-    </div>
+  let html = '<section class="box summary"><p>' + esc(p.summary) + '</p></section>';
+  html += '<section class="box"><h2>' + esc(p.tableTitle) + '</h2><div class="table-wrap"><table><thead><tr>';
+  html += p.tableHeaders.map(function (h) { return '<th>' + esc(h) + '</th>'; }).join('');
+  html += '</tr></thead><tbody>';
+  html += p.tableRows.map(function (row) {
+    return '<tr>' + row.map(function (cell) { return '<td>' + esc(cell) + '</td>'; }).join('') + '</tr>';
+  }).join('');
+  html += '</tbody></table></div></section>';
 
-    <h2>1. Overview</h2>
-    <p>
-      This Privacy Policy explains how <strong>QuoteVault</strong> ("the App"), developed and maintained by
-      Elmokhtar Ait Bennacer ("we," "us," or "our"), handles information when you use our Android application.
-      QuoteVault is built as an offline-first estimate, quote, bid, invoice, loyal-client payment-plan, and job
-      document workspace with no required login and no developer cloud storage.
-    </p>
+  p.sections.forEach(function (sec) {
+    const heading = sec[0];
+    const body = sec[1];
+    const extra = sec[2];
+    html += '<section class="box"><h2>' + esc(heading) + '</h2>';
+    if (extra === 'email') {
+      html += '<p>' + esc(body) + '<a href="mailto:' + EMAIL + '">' + EMAIL + '</a></p>';
+    } else if (body) {
+      html += '<p>' + esc(body) + '</p>';
+    }
+    if (Array.isArray(extra)) {
+      html += '<ul>' + extra.map(function (item) { return '<li>' + esc(item) + '</li>'; }).join('') + '</ul>';
+    } else if (extra === 'links') {
+      html += '<p><a href="' + P_PRIV + '" target="_blank" rel="noopener">' + esc(p.link1) + '</a> · ';
+      html += '<a href="' + P_PART + '" target="_blank" rel="noopener">' + esc(p.link2) + '</a></p>';
+    }
+    html += '</section>';
+  });
 
-    <h2>2. Information Stored Strictly on Your Device</h2>
-    <p>
-      All records you create, import, or attach inside QuoteVault are stored locally on your Android device
-      inside the App's private Room SQLite database, app storage directories, and encrypted local preferences:
-    </p>
-    <ul>
-      <li><strong>Business Profile &amp; Eye-Masked Private Fields:</strong> Business name, logo, address, email, phone, website, default signature, QR payment image, preferred payment instructions (such as ACH, Zelle, Venmo, Cash App, Check, Cash, or PayPal), and sensitive fields masked behind the eye toggle (such as Tax ID / EIN / TIN, state license numbers, bank/routing details, payment handles, and private notes).</li>
-      <li><strong>Estimates, Quotes, Bids &amp; Invoices:</strong> Proposal types (Estimate, Quote, Bid, Proposal), Good/Better/Best option tiers, validity dates, trade sections, exclusions, retainage/holdback values, creditable site-visit fees, change orders (additions, credits, and schedule impact), saved service/material items, hidden material cost/markup rates, and warranty or lien-waiver template drafts.</li>
-      <li><strong>Clients, Loyal-Client Payment Plans &amp; Dated Archives:</strong> Client contact details, loyal-client flags, deposits, installment schedules, collection timestamps, receipt references, and archived collection statements.</li>
-      <li><strong>Expenses, Mileage, Time Tracking &amp; Subcontractor W-9 Records:</strong> Per-job expenses, receipt images, before/after job photos, manual business mileage logs (entered manually without background GPS tracking), job timer sessions, and subcontractor W-9 status and attached local files.</li>
-      <li><strong>Saved &amp; Exported Files:</strong> Generated PDF, PNG, CSV, XLSX, DOCX, JSON backup, thermal receipt, and ZIP job closeout files indexed in <em>Tools &rarr; Storage &amp; Saved Files</em> with file name, issue date, and disk size.</li>
-    </ul>
-    <p>
-      We do not collect, access, sell, rent, or receive any of the records listed above.
-    </p>
-
-    <h2>3. App Lock, Biometrics, Eye-Toggle Vault &amp; Factory Reset</h2>
-    <ul>
-      <li><strong>PIN &amp; Security Question:</strong> If you enable the optional PIN lock or unlock eye-masked private fields, your PIN and normalized security question answer are stored locally as salted cryptographic hashes (<code>SHA-256</code>) inside Android encrypted local storage (<code>EncryptedSharedPreferences</code>). Plaintext PINs and answers are never saved and never sent to any external server.</li>
-      <li><strong>Fingerprint / Biometric Unlock:</strong> Biometric authentication is handled solely by Android via <code>BiometricPrompt</code>. QuoteVault never accesses, stores, or transmits raw fingerprint or biometric data.</li>
-      <li><strong>In-App Factory Reset:</strong> If you forget both your PIN and security answer (or trigger Factory Reset in Settings), confirming the red warning dialog permanently erases the local database, cached photos, generated files, preferences, and encrypted lock keys on your device.</li>
-    </ul>
-
-    <h2>4. On-Device Smart Assistant, Voice Dictation &amp; Local Notifications</h2>
-    <ul>
-      <li><strong>Local Smart Fill &amp; Document Audit:</strong> Text parsing, local rate memory suggestions, and pre-send checks execute locally on your phone against your on-device database without uploading your documents to developer AI servers.</li>
-      <li><strong>Voice Input:</strong> When you tap a microphone icon, QuoteVault launches your device's built-in Android speech recognition service, governed by your device and operating system settings.</li>
-      <li><strong>Local Scheduled Alerts:</strong> Job reminders and payment-plan / overdue invoice notifications (including the inline <em>Collected</em> notification button) are scheduled locally on your device via Android notification and alarm services.</li>
-    </ul>
-
-    <h2>5. Third-Party Advertising (Google AdMob)</h2>
-    <p>
-      QuoteVault is free to use without subscriptions and displays ads through <strong>Google AdMob</strong>
-      (Google Mobile Ads SDK). While your documents, clients, photos, and lock credentials stay strictly on your
-      device, Google AdMob may automatically collect and process standard advertising and diagnostic information
-      under Google's policies, including:
-    </p>
-    <ul>
-      <li>Device and network metadata (such as IP address, device model, OS version, language, and coarse region).</li>
-      <li>Advertising identifiers (such as the Android Advertising ID, subject to your device settings and consent choices).</li>
-      <li>Ad interaction and diagnostic events (impressions, clicks, rewarded ad completions, and performance telemetry).</li>
-    </ul>
-    <p>
-      Where required by law, consent choices are presented through Google's User Messaging Platform (UMP).
-      For details, see
-      <a href="https://google.com" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>
-      and
-      <a href="https://google.com" target="_blank" rel="noopener noreferrer">How Google uses information from sites or apps that use our services</a>.
-    </p>
-    <h2>6. Device Permissions &amp; User-Initiated Sharing</h2>
-    <ul>
-      <li><strong>Notifications &amp; Scheduled Alarms:</strong> Used only to deliver local job reminders and payment-plan / overdue invoice alerts you create.</li>
-      <li><strong>Camera, Photo &amp; File Picker:</strong> Used only when you choose to add a logo, QR payment image, before/after job photo, receipt photo, W-9 file, or restore a local JSON backup.</li>
-      <li><strong>Biometric Hardware:</strong> Used only when you enable fingerprint or biometric unlock.</li>
-      <li><strong>Internet &amp; Network State:</strong> Used by Google AdMob to load ads and when you explicitly open external links (such as this policy).</li>
-      <li><strong>User-Initiated Exports &amp; Sharing:</strong> Files leave your device only when you explicitly save or share them using Android's share sheet or document picker.</li>
-    </ul>
-
-    <h2>7. Data Retention, Deletion &amp; Control</h2>
-    <ul>
-      <li>Delete individual exported files, photos, or backups anytime inside <em>Tools &rarr; Storage &amp; Saved Files</em>. Deleting an exported file frees phone storage without altering active invoice balances or remaining loyal-client installment totals.</li>
-      <li>Export or restore full local JSON backups at any time.</li>
-      <li>Erase all local app data immediately via the in-app Factory Reset option or by clearing app storage / uninstalling QuoteVault in Android Settings.</li>
-    </ul>
-
-    <h2>8. Legal, Tax &amp; Template Disclaimer</h2>
-    <p>
-      QuoteVault provides customizable business templates (including estimates, quotes, bids, proposals, invoices,
-      payment-plan schedules, warranty notes, lien-waiver drafts, mileage logs, and W-9 / 1099-NEC tracking logs)
-      solely for organizational convenience. They do not constitute legal, tax, or accounting advice. Please confirm
-      applicable state and federal rules with a qualified attorney or accountant.
-    </p>
-
-    <h2>9. Children's Privacy</h2>
-    <p>
-      QuoteVault is designed for adult contractors, freelancers, and business operators and is not directed to
-      children under 13 years of age. We do not knowingly collect personal information from children.
-    </p>
-
-    <h2>10. Changes to This Privacy Policy</h2>
-    <p>
-      We may update this Privacy Policy as QuoteVault evolves or legal requirements change. Updates will be posted
-      on this page with a revised "Last Updated" date and reflected in the in-app privacy section.
-    </p>
-
-    <h2>11. Contact Us</h2>
-    <p>
-      For any questions or requests regarding this Privacy Policy or QuoteVault, please contact:<br />
-      <strong> Ait Bennacer</strong><br />
-      Email: <a href="mailto:elmokhtaraitbennacer@gmail.com">elmokhtaraitbennacer@gmail.com</a>
-    </p>
-
-    <footer>
-      &copy; 2026 QuoteVault. All rights reserved.
-    </footer>
-  </main>
+  document.getElementById('content').innerHTML = html;
+  try { localStorage.setItem('quotevault_policy_lang', code); } catch (e) {}
+}
+document.getElementById('langSelect').addEventListener('change', function (e) {
+  renderPolicy(e.target.value);
+});
+(function () {
+  let initial = 'en';
+  try {
+    const saved = localStorage.getItem('quotevault_policy_lang');
+    if (saved && POLICIES[saved]) {
+      initial = saved;
+    } else {
+      const nav = (navigator.language || 'en').slice(0, 2).toLowerCase();
+      if (POLICIES[nav]) initial = nav;
+    }
+  } catch (e) {}
+  renderPolicy(initial);
+})();
+</script>
 </body>
 </html>
